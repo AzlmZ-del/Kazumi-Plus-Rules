@@ -57,7 +57,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | MuteFun | <https://www.mutedm.com> | XPath | 1.6 | 2026-11-18 |
 | 路漫漫 | <https://www.lmm22.com> | API 搜索 + XPath 章节 | 2.6 | 2026-11-17 |
 | 七色番 | <https://www.7sefun.top> | XPath | 1.8 | 2026-11-16 |
-| 次元城 | <https://www.cycani.org> | API | 2.4 | 2026-11-16 |
+| 次元城 | <https://www.cycani.org> | API | 2.5 | 2026-11-16 |
 | giriGiriLove | <https://m3u8.girigirilove.com> | API | 2.7 | 2026-11-15 |
 | Hanime1 | <https://hanime1.me> | XPath | 0.4 | 2026-11-11 |
 | omofuni | <https://omofun.in> | XPath | 1.4 | 2026-11-11 |
