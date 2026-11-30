@@ -73,10 +73,10 @@
     "name": "omofuna",
     "author": "AzlmZ-del",
     "type": "XPath",
-    "version": "1.1",
+    "version": "1.2",
     "useNativePlayer": false,
     "antiCrawlerEnabled": true,
-    "lastUpdate": 1792568540000
+    "lastUpdate": 1796058034000
   },
   {
     "name": "omofuni",
