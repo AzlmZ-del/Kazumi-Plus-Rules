@@ -21,3 +21,6 @@ Thumbs.db
 
 # agent 临时文件（会话产物，勿提交）
 /tmp/
+
+# DSH 会话产物（handoff 记录等）
+.dsh/
