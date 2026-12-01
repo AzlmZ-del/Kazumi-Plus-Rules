@@ -53,7 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
-| 天天动漫 | <https://www.ttdm14.me> |  | 1.0 | 2026-12-01 |
+| 天天动漫 | <https://www.ttdm14.me> | API | 1.0 | 2026-12-01 |
 | 次元城 | <https://www.cycani.org> | API | 2.5 | 2026-12-01 |
 | omofuna | <https://www.omofuna.com> | XPath | 1.2 | 2026-12-01 |
 | MuteFun | <https://www.mutedm.com> | XPath | 1.6 | 2026-11-18 |
