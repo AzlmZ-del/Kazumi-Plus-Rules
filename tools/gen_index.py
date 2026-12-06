@@ -205,11 +205,17 @@ def sync_readme(entries: list[dict], check_only: bool) -> int:
     """把 README 里标记之间的表格换成最新内容。返回 0 正常，1 不一致。"""
     path = REPO_ROOT / README_NAME
     if not path.exists():
+        if check_only:
+            print(f"缺少 {README_NAME}，无法校验收录的源表格", file=sys.stderr)
+            return 1
         return 0
 
     text = path.read_text(encoding="utf-8")
     start = text.find(TABLE_START)
     end = text.find(TABLE_END)
+    if check_only and (text.count(TABLE_START) != 1 or text.count(TABLE_END) != 1 or end < start):
+        print(f"{README_NAME} 的规则表格须有且仅有一对按顺序排列的标记", file=sys.stderr)
+        return 1
     if start < 0 or end < 0 or end < start:
         print(f"{README_NAME} 里没找到表格标记，跳过收录的源表格同步", file=sys.stderr)
         return 0
