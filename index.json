@@ -182,11 +182,11 @@
     "name": "路漫漫",
     "author": "小鲸鱼",
     "type": "混合",
-    "version": "2.6",
+    "version": "2.7",
     "directConnection": true,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1794892163000
+    "lastUpdate": 1796591815000
   },
   {
     "name": "青空次元",
