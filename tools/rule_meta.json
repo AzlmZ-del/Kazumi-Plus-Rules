@@ -82,5 +82,9 @@
   "天天动漫": {
     "site": "https://www.ttdm14.me",
     "mode": "API"
+  },
+  "月見乃依": {
+    "site": "https://bangumi.nl",
+    "mode": "API"
   }
 }

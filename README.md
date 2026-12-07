@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| 月見乃依 | <https://bangumi.nl> | API | 1.0 | 2026-12-08 |
 | 路漫漫 | <https://www.lmm21.com> | API 搜索 + XPath 章节 | 2.7 | 2026-12-07 |
 | 天天动漫 | <https://www.ttdm14.me> | API | 1.0 | 2026-12-01 |
 | 次元城 | <https://www.cycani.org> | API | 2.5 | 2026-12-01 |
