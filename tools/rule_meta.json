@@ -86,5 +86,9 @@
   "月見乃依": {
     "site": "https://bangumi.nl",
     "mode": "API"
+  },
+  "星之海": {
+    "site": "https://xzhacg.com",
+    "mode": "XPath"
   }
 }
