@@ -129,6 +129,16 @@
     "lastUpdate": 1796130997000
   },
   {
+    "name": "星之海",
+    "author": "小鲸鱼",
+    "type": "XPath",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1796668827000
+  },
+  {
     "name": "月之祠",
     "author": "小鲸鱼",
     "type": "混合",
