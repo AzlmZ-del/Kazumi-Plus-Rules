@@ -1,0 +1,56 @@
+{
+    "api": "9",
+    "type": "anime",
+    "name": "月見乃依",
+    "author": "小鲸鱼",
+    "version": "1.0",
+    "muliSources": true,
+    "useWebview": true,
+    "useNativePlayer": false,
+    "usePost": false,
+    "useLegacyParser": false,
+    "adBlocker": false,
+    "directConnection": false,
+    "baseURL": "https://bangumi.nl",
+    "userAgent": "",
+    "referer": "",
+    "searchMode": "api",
+    "searchApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://bangumi.nl/api/animes/search",
+            "headers": {
+                "X-Bangumi-App": "client"
+            },
+            "query": {
+                "keyword": "@keyword",
+                "page": 1
+            },
+            "bodyType": "none"
+        },
+        "listPath": "$.data.list[*]",
+        "namePath": "$.title_cn",
+        "sourcePath": "$.id",
+        "sourceTemplate": "https://bangumi.nl/api/series/by-anime/@source"
+    },
+    "chapterMode": "api",
+    "chapterApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://bangumi.nl/api/series/by-anime/@source",
+            "headers": {
+                "X-Bangumi-App": "client"
+            },
+            "bodyType": "none"
+        },
+        "format": "nested",
+        "roadsPath": "",
+        "roadNamePath": "",
+        "episodesPath": "$.data[*]",
+        "episodeNamePath": "$.name_cn",
+        "episodeUrlPath": "$.source_series_id",
+        "episodePage": {
+            "url": "https://bangumi.nl/watch/@episodeUrl"
+        }
+    }
+}
