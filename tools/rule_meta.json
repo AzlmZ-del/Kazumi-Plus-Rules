@@ -90,5 +90,9 @@
   "星之海": {
     "site": "https://xzhacg.com",
     "mode": "XPath"
+  },
+  "花子动漫": {
+    "site": "https://www.huazidm.com",
+    "mode": "API"
   }
 }
