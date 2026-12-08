@@ -1,0 +1,65 @@
+{
+    "api": "9",
+    "type": "anime",
+    "name": "花子动漫",
+    "author": "小鲸鱼",
+    "version": "1.0",
+    "muliSources": false,
+    "useWebview": false,
+    "useNativePlayer": false,
+    "usePost": false,
+    "useLegacyParser": false,
+    "adBlocker": false,
+    "directConnection": false,
+    "baseURL": "",
+    "userAgent": "",
+    "referer": "https://www.huazidm.com/",
+    "searchMode": "api",
+    "searchApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://www.huazidm.com/api/videos",
+            "headers": {},
+            "query": {
+                "q": "@keyword",
+                "page": "1",
+                "pageSize": "20"
+            },
+            "bodyType": "none"
+        },
+        "listPath": "$.list[*]",
+        "namePath": "$.vodName",
+        "sourcePath": "$.vodId",
+        "sourceTemplate": ""
+    },
+    "chapterMode": "api",
+    "chapterApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://www.huazidm.com/api/videos/@source",
+            "headers": {},
+            "query": {},
+            "bodyType": "none"
+        },
+        "format": "nested",
+        "roadsPath": "$.data.playSources[*]",
+        "roadNamePath": "$.sourceName",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.name",
+        "episodeUrlPath": "$.url",
+        "variables": {},
+        "play": {
+            "request": {
+                "method": "POST",
+                "url": "https://www.huazidm.com/api/play/resolve",
+                "headers": {},
+                "query": {},
+                "bodyType": "json",
+                "body": {
+                    "url": "@episodeUrl"
+                }
+            },
+            "urlPath": "$.playUrl"
+        }
+    }
+}
