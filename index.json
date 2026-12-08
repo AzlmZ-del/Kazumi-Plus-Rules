@@ -199,6 +199,16 @@
     "lastUpdate": 1794162846000
   },
   {
+    "name": "花子动漫",
+    "author": "小鲸鱼",
+    "type": "API",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1796773110000
+  },
+  {
     "name": "路漫漫",
     "author": "小鲸鱼",
     "type": "混合",
