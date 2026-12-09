@@ -20,6 +20,16 @@
     "lastUpdate": 1794163332000
   },
   {
+    "name": "AniWatch",
+    "author": "小鲸鱼",
+    "type": "API",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1796844715000
+  },
+  {
     "name": "E站弹幕网",
     "author": "小鲸鱼",
     "type": "XPath",
