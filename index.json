@@ -172,11 +172,11 @@
     "name": "次元城",
     "author": "小鲸鱼",
     "type": "API",
-    "version": "2.5",
+    "version": "2.6",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1796060550000
+    "lastUpdate": 1796831919000
   },
   {
     "name": "稀饭动漫（新）",

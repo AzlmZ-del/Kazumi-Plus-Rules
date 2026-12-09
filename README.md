@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| 次元城 | <https://www.cycani.org> | API | 2.6 | 2026-12-09 |
 | 花子动漫 | <https://www.huazidm.com> | API | 1.0 | 2026-12-09 |
 | 星之海 | <https://xzhacg.com> | XPath | 1.0 | 2026-12-08 |
 | 月見乃依 | <https://bangumi.nl> | API | 1.0 | 2026-12-08 |
