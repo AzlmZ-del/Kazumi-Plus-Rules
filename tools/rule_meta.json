@@ -94,5 +94,9 @@
   "花子动漫": {
     "site": "https://www.huazidm.com",
     "mode": "API"
+  },
+  "AniWatch": {
+    "site": "https://www.aniwatch.top",
+    "mode": "API"
   }
 }

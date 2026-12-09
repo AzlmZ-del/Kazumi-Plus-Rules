@@ -1,0 +1,71 @@
+{
+    "api": "9",
+    "type": "anime",
+    "name": "AniWatch",
+    "author": "小鲸鱼",
+    "version": "1.0",
+    "muliSources": false,
+    "useWebview": false,
+    "useNativePlayer": false,
+    "usePost": false,
+    "useLegacyParser": false,
+    "adBlocker": false,
+    "directConnection": false,
+    "baseURL": "https://www.aniwatch.top",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "referer": "https://www.aniwatch.top/",
+    "searchMode": "api",
+    "searchApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://www.aniwatch.top/api/animes",
+            "headers": {
+                "Cookie": "b=b1"
+            },
+            "query": {
+                "q": "@keyword",
+                "page": 1,
+                "limit": 20
+            },
+            "bodyType": "none"
+        },
+        "listPath": "$.data.list[*]",
+        "namePath": "$.title",
+        "sourcePath": "$.id"
+    },
+    "chapterMode": "api",
+    "chapterApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://www.aniwatch.top/api/animes/@source/episodes",
+            "headers": {
+                "Cookie": "b=b1"
+            },
+            "query": {},
+            "bodyType": "none"
+        },
+        "format": "nested",
+        "roadsPath": "",
+        "roadNamePath": "",
+        "episodesPath": "$.data[*]",
+        "episodeNamePath": "$.title",
+        "episodeUrlPath": "$.id",
+        "episodePage": {
+            "url": "https://www.aniwatch.top/api/episodes/@episodeUrl",
+            "query": {}
+        },
+        "play": {
+            "request": {
+                "method": "GET",
+                "url": "",
+                "headers": {
+                    "Cookie": "b=b1",
+                    "Referer": "https://www.aniwatch.top/"
+                },
+                "query": {},
+                "bodyType": "none"
+            },
+            "urlPath": "$.data.video_url"
+        }
+    }
+}
