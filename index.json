@@ -189,6 +189,16 @@
     "lastUpdate": 1796831919000
   },
   {
+    "name": "次元方舟",
+    "author": "小鲸鱼",
+    "type": "混合",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1796937987000
+  },
+  {
     "name": "稀饭动漫（新）",
     "author": "小鲸鱼",
     "type": "API",
