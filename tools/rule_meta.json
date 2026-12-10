@@ -98,5 +98,9 @@
   "AniWatch": {
     "site": "https://www.aniwatch.top",
     "mode": "API"
+  },
+  "次元方舟": {
+    "site": "https://www.qkacg.top",
+    "mode": "API 搜索 + XPath 章节"
   }
 }

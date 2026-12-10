@@ -1,0 +1,37 @@
+{
+    "api": "9",
+    "type": "anime",
+    "name": "次元方舟",
+    "author": "小鲸鱼",
+    "version": "1.0",
+    "muliSources": false,
+    "useWebview": true,
+    "useNativePlayer": false,
+    "usePost": false,
+    "useLegacyParser": false,
+    "adBlocker": true,
+    "directConnection": false,
+    "baseURL": "https://www.qkacg.top",
+    "userAgent": "",
+    "referer": "https://www.qkacg.top/",
+    "searchMode": "api",
+    "searchApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://www.qkacg.top/index.php/ajax/suggest",
+            "query": {
+                "mid": "1",
+                "wd": "@keyword",
+                "limit": 10
+            }
+        },
+        "listPath": "$.list[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.id",
+        "sourceTemplate": "https://www.qkacg.top/pages/@source.html"
+    },
+    "chapterMode": "xpath",
+    "chapterRoads": "//ul[@class~='anthology-list-play']",
+    "chapterRoadName": "//div[@class~='anthology-tab']//a",
+    "chapterResult": "//a"
+}
