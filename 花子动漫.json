@@ -11,7 +11,7 @@
     "useLegacyParser": false,
     "adBlocker": false,
     "directConnection": false,
-    "baseURL": "",
+    "baseURL": "https://www.huazidm.com",
     "userAgent": "",
     "referer": "https://www.huazidm.com/",
     "searchMode": "api",
