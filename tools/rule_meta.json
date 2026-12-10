@@ -102,5 +102,9 @@
   "次元方舟": {
     "site": "https://www.qkacg.top",
     "mode": "API 搜索 + XPath 章节"
+  },
+  "喵次元": {
+    "site": "https://www.miaocy.cc",
+    "mode": "XPath"
   }
 }
