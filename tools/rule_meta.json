@@ -102,5 +102,9 @@
   "喵次元": {
     "site": "https://www.miaocy.cc",
     "mode": "XPath"
+  },
+  "KanAV": {
+    "site": "https://kanav.ad",
+    "mode": "API 搜索 + XPath 章节"
   }
 }

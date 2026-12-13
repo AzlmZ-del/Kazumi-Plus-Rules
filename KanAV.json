@@ -1,0 +1,32 @@
+{
+    "api": "9",
+    "type": "anime",
+    "name": "KanAV",
+    "version": "1.0",
+    "muliSources": false,
+    "useWebview": true,
+    "useNativePlayer": false,
+    "usePost": false,
+    "useLegacyParser": false,
+    "adBlocker": true,
+    "baseURL": "https://kanav.ad",
+    "searchMode": "api",
+    "searchApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://kanav.ad/index.php/ajax/suggest",
+            "query": {
+                "mid": "1",
+                "wd": "@keyword",
+                "limit": 10
+            }
+        },
+        "listPath": "$.list[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.id",
+        "sourceTemplate": "https://kanav.ad/index.php/vod/play/id/@source/sid/1/nid/1.html"
+    },
+    "chapterMode": "xpath",
+    "chapterRoads": "//div[@class~='hr-vod']/following-sibling::div",
+    "chapterResult": "/a"
+}
