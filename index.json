@@ -60,6 +60,15 @@
     "lastUpdate": 1794400692000
   },
   {
+    "name": "KanAV",
+    "author": "AzlmZ-del",
+    "type": "混合",
+    "version": "1.0",
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797152749000
+  },
+  {
     "name": "MuteFun",
     "author": "小鲸鱼",
     "type": "XPath",

@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| KanAV | <https://kanav.ad> | API 搜索 + XPath 章节 | 1.0 | 2026-12-13 |
 | 次元方舟 | <https://www.qkacg.top> | API 搜索 + XPath 章节 | 1.1 | 2026-12-11 |
 | 喵次元 | <https://www.miaocy.cc> | XPath | 1.0 | 2026-12-11 |
 | AniWatch | <https://www.aniwatch.top> | API | 1.0 | 2026-12-10 |
