@@ -148,6 +148,16 @@
     "lastUpdate": 1794175441000
   },
   {
+    "name": "哔咪动漫",
+    "author": "小鲸鱼",
+    "type": "混合",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797273916000
+  },
+  {
     "name": "喵次元",
     "author": "小鲸鱼",
     "type": "XPath",
