@@ -210,12 +210,12 @@
   {
     "name": "次元方舟",
     "author": "小鲸鱼",
-    "type": "混合",
-    "version": "1.1",
+    "type": "API",
+    "version": "1.2",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1796943694000
+    "lastUpdate": 1797256248000
   },
   {
     "name": "稀饭动漫（新）",
