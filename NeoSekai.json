@@ -1,0 +1,62 @@
+{
+    "api": "9",
+    "type": "anime",
+    "name": "NeoSekai",
+    "author": "小鲸鱼",
+    "version": "1.0",
+    "muliSources": false,
+    "useWebview": false,
+    "useNativePlayer": false,
+    "usePost": false,
+    "useLegacyParser": false,
+    "adBlocker": false,
+    "directConnection": false,
+    "baseURL": "https://neosek.ai",
+    "searchMode": "api",
+    "searchApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://api.neosek.ai/api/v1/search",
+            "headers": {},
+            "query": {
+                "q": "@keyword",
+                "content_type": "anime",
+                "limit": 100
+            },
+            "bodyType": "none"
+        },
+        "listPath": "$.data.items[*]",
+        "namePath": "$.title",
+        "sourcePath": "$.id"
+    },
+    "chapterMode": "api",
+    "chapterApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://api.neosek.ai/api/v1/works/@source/units",
+            "headers": {},
+            "query": {},
+            "bodyType": "none"
+        },
+        "format": "nested",
+        "roadsPath": "",
+        "roadNamePath": "",
+        "episodesPath": "$.data.items[*]",
+        "episodeNamePath": "$.title",
+        "episodeUrlPath": "$.id",
+        "episodePage": {
+            "url": "https://api.neosek.ai/api/v1/units/@episodeUrl/items",
+            "query": {}
+        },
+        "play": {
+            "request": {
+                "method": "GET",
+                "url": "",
+                "headers": {},
+                "query": {},
+                "bodyType": "none"
+            },
+            "urlPath": "$.data.items[0].video.hls.url"
+        }
+    }
+}

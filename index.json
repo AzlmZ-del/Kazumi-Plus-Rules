@@ -89,6 +89,16 @@
     "lastUpdate": 1794318309000
   },
   {
+    "name": "NeoSekai",
+    "author": "小鲸鱼",
+    "type": "API",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797270869000
+  },
+  {
     "name": "omofuna",
     "author": "AzlmZ-del",
     "type": "XPath",

@@ -106,5 +106,9 @@
   "KanAV": {
     "site": "https://kanav.ad",
     "mode": "API 搜索 + XPath 章节"
+  },
+  "NeoSekai": {
+    "site": "https://neosek.ai",
+    "mode": "API"
   }
 }
