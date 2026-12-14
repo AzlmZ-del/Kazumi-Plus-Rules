@@ -122,5 +122,9 @@
   "量子资源": {
     "site": "https://lzizy.net",
     "mode": "API"
+  },
+  "MiFun": {
+    "site": "https://ios.mifun.org",
+    "mode": "API 搜索 + XPath 章节"
   }
 }
