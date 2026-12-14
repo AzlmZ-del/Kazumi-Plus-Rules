@@ -69,6 +69,16 @@
     "lastUpdate": 1797152749000
   },
   {
+    "name": "MiliMili",
+    "author": "待定",
+    "type": "API",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797273177000
+  },
+  {
     "name": "MuteFun",
     "author": "小鲸鱼",
     "type": "XPath",
