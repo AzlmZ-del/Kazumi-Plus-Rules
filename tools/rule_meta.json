@@ -118,5 +118,9 @@
   "MiliMili": {
     "site": "https://milimili.moe",
     "mode": "API"
+  },
+  "量子资源": {
+    "site": "https://lzizy.net",
+    "mode": "API"
   }
 }

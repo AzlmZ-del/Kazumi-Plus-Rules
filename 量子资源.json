@@ -1,0 +1,51 @@
+{
+    "api": "9",
+    "type": "anime",
+    "name": "量子资源",
+    "author": "小鲸鱼",
+    "version": "1.0",
+    "muliSources": false,
+    "useWebview": false,
+    "useNativePlayer": false,
+    "usePost": false,
+    "useLegacyParser": false,
+    "adBlocker": false,
+    "directConnection": false,
+    "baseURL": "https://lzizy.net",
+    "searchMode": "api",
+    "searchApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://lzzyapi.com/api.php/provide/vod/",
+            "headers": {},
+            "query": {
+                "ac": "list",
+                "wd": "@keyword"
+            },
+            "bodyType": "none"
+        },
+        "listPath": "$.list[*]",
+        "namePath": "$.vod_name",
+        "sourcePath": "$.vod_id"
+    },
+    "chapterMode": "api",
+    "chapterApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://lzzyapi.com/api.php/provide/vod/",
+            "headers": {},
+            "query": {
+                "ac": "detail",
+                "ids": "@source",
+                "from": "lzm3u8"
+            },
+            "bodyType": "none"
+        },
+        "format": "delimited",
+        "roadNamesPath": "$.list[0].vod_play_from",
+        "roadEpisodesPath": "$.list[0].vod_play_url",
+        "roadSeparator": "$$$",
+        "episodeSeparator": "#",
+        "fieldSeparator": "$"
+    }
+}
