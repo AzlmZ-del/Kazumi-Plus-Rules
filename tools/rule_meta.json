@@ -110,5 +110,9 @@
   "NeoSekai": {
     "site": "https://neosek.ai",
     "mode": "API"
+  },
+  "MiliMili": {
+    "site": "https://milimili.moe",
+    "mode": "API"
   }
 }

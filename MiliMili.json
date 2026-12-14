@@ -1,0 +1,97 @@
+{
+    "api": "9",
+    "type": "anime",
+    "name": "MiliMili",
+    "author": "待定",
+    "version": "1.0",
+    "muliSources": false,
+    "useWebview": false,
+    "useNativePlayer": false,
+    "usePost": false,
+    "useLegacyParser": false,
+    "adBlocker": false,
+    "directConnection": false,
+    "baseURL": "",
+    "searchMode": "api",
+    "searchApiConfig": {
+        "request": {
+            "method": "POST",
+            "url": "https://milimili.moe/milimili.platform.v1.PlatformService/SearchVideos",
+            "headers": {
+                "Connect-Protocol-Version": "1"
+            },
+            "query": {},
+            "bodyType": "json",
+            "body": {
+                "query": "@keyword",
+                "limit": 50,
+                "sectionSlug": "",
+                "contentType": "pgc"
+            }
+        },
+        "listPath": "$.videos[*]",
+        "namePath": "$.title",
+        "sourcePath": "$.shortId"
+    },
+    "chapterMode": "api",
+    "chapterApiConfig": {
+        "request": {
+            "method": "POST",
+            "url": "https://milimili.moe/milimili.platform.v1.PlatformService/GetBangumi",
+            "headers": {
+                "Connect-Protocol-Version": "1"
+            },
+            "query": {},
+            "bodyType": "json",
+            "body": {
+                "shortId": "@source"
+            }
+        },
+        "format": "nested",
+        "roadsPath": "",
+        "roadNamePath": "",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.episodeLabel",
+        "episodeUrlPath": "$.ep",
+        "play": {
+            "request": {
+                "method": "POST",
+                "url": "https://milimili.moe/milimili.platform.v1.PlatformService/GetEpisode",
+                "headers": {
+                    "Connect-Protocol-Version": "1"
+                },
+                "query": {},
+                "bodyType": "json",
+                "body": {
+                    "ep": "@episodeUrl"
+                }
+            },
+            "urlPath": "$.episode.mediaUrl"
+        }
+    },
+    "auth": {
+        "enabled": true,
+        "login": {
+            "method": "POST",
+            "url": "https://milimili.moe/milimili.platform.v1.PlatformService/LoginNative",
+            "headers": {
+                "Connect-Protocol-Version": "1"
+            },
+            "query": {},
+            "bodyType": "json",
+            "body": {
+                "handle": "@username",
+                "password": "@password",
+                "device": {
+                    "installationId": "076525f8-d1f0-42c0-ad76-6d2ec878b9a7",
+                    "name": "Windows PC",
+                    "platform": "windows",
+                    "appVersion": "1.0"
+                }
+            }
+        },
+        "tokenPath": "$.accessToken",
+        "headerName": "Authorization",
+        "tokenPrefix": "Bearer "
+    }
+}
