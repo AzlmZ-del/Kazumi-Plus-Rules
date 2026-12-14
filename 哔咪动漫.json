@@ -1,0 +1,36 @@
+{
+    "api": "9",
+    "type": "anime",
+    "name": "哔咪动漫",
+    "author": "小鲸鱼",
+    "version": "1.0",
+    "muliSources": false,
+    "useWebview": false,
+    "useNativePlayer": false,
+    "usePost": false,
+    "useLegacyParser": false,
+    "adBlocker": false,
+    "directConnection": false,
+    "baseURL": "https://www.bimiacg14.net",
+    "searchMode": "api",
+    "searchApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://www.bimiacg14.net/index.php/ajax/suggest",
+            "headers": {},
+            "query": {
+                "mid": "1",
+                "wd": "@keyword"
+            },
+            "bodyType": "none"
+        },
+        "listPath": "$.list[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.id",
+        "sourceTemplate": "https://www.bimiacg14.net/bangumi/bi/@source/"
+    },
+    "chapterMode": "xpath",
+    "chapterRoads": "//*[@role='tabpanel']",
+    "chapterRoadName": "//*[@role='tab']",
+    "chapterResult": "//a"
+}
