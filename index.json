@@ -69,6 +69,16 @@
     "lastUpdate": 1797152749000
   },
   {
+    "name": "MiFun",
+    "author": "小鲸鱼",
+    "type": "混合",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797278730000
+  },
+  {
     "name": "MiliMili",
     "author": "待定",
     "type": "API",
