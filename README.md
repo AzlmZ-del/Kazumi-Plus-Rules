@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| Animoe动漫 | <https://animoe.org> | API 搜索 + XPath 章节 | 1.0 | 2026-12-15 |
 | MiFun | <https://ios.mifun.org> | API 搜索 + XPath 章节 | 1.0 | 2026-12-15 |
 | 量子资源 | <https://lzizy.net> | API | 1.0 | 2026-12-15 |
 | 哔咪动漫 | <https://www.bimiacg14.net> | API 搜索 + XPath 章节 | 1.0 | 2026-12-15 |
