@@ -278,6 +278,16 @@
     "lastUpdate": 1796591815000
   },
   {
+    "name": "量子资源",
+    "author": "小鲸鱼",
+    "type": "API",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797275780000
+  },
+  {
     "name": "青空次元",
     "author": "小鲸鱼",
     "type": "API",
