@@ -129,6 +129,16 @@
     "lastUpdate": 1797271121000
   },
   {
+    "name": "omofun-app",
+    "author": "小鲸鱼",
+    "type": "API",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797409071000
+  },
+  {
     "name": "omofuna",
     "author": "AzlmZ-del",
     "type": "XPath",
