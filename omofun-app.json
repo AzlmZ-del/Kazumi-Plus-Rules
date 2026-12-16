@@ -1,0 +1,85 @@
+{
+  "api": "10",
+  "type": "anime",
+  "name": "omofun-app",
+  "author": "小鲸鱼",
+  "version": "1.0",
+  "muliSources": false,
+  "useWebview": false,
+  "useNativePlayer": false,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "directConnection": false,
+  "baseURL": "https://trans.gavhscnmj.cc:9091",
+  "grpc": {
+    "descriptor": "CrYXChBvbW9mdW4tYXBwLnByb3RvEgpjb250ZW50LnYxIogCCgpWb2RTdW1tYXJ5EhUKBnZvZF9pZBgBIAEoA1IFdm9kSWQSFAoFdGl0bGUYAiABKAlSBXRpdGxlEhsKCWNvdmVyX3VybBgDIAEoCVIIY292ZXJVcmwSGAoHcmVtYXJrcxgEIAEoCVIHcmVtYXJrcxIWCgZnZW5yZXMYBSABKAlSBmdlbnJlcxISCgR5ZWFyGAYgASgJUgR5ZWFyEhYKBnJlZ2lvbhgHIAEoCVIGcmVnaW9uEhoKCGxhbmd1YWdlGAggASgJUghsYW5ndWFnZRIgCgtkZXNjcmlwdGlvbhgJIAEoCVILZGVzY3JpcHRpb24SFAoFc2NvcmUYCyABKAJSBXNjb3JlImIKEVNlYXJjaFZvZHNSZXF1ZXN0EhgKB2tleXdvcmQYASABKAlSB2tleXdvcmQSGwoJcGFnZV9zaXplGAMgASgFUghwYWdlU2l6ZRIWCgZjdXJzb3IYBCABKAlSBmN1cnNvciKSAQoSU2VhcmNoVm9kc1Jlc3BvbnNlEhQKBXRvdGFsGAEgASgFUgV0b3RhbBIqCgR2b2RzGAIgAygLMhYuY29udGVudC52MS5Wb2RTdW1tYXJ5UgR2b2RzEh8KC25leHRfY3Vyc29yGAMgASgJUgpuZXh0Q3Vyc29yEhkKCGhhc19tb3JlGAQgASgIUgdoYXNNb3JlInsKD0xpc3RWb2RzUmVxdWVzdBIfCgtjYXRlZ29yeV9pZBgBIAEoBVIKY2F0ZWdvcnlJZBISCgRzb3J0GAUgASgJUgRzb3J0EhsKCXBhZ2Vfc2l6ZRgHIAEoBVIIcGFnZVNpemUSFgoGY3Vyc29yGAggASgJUgZjdXJzb3IiegoQTGlzdFZvZHNSZXNwb25zZRIqCgR2b2RzGAIgAygLMhYuY29udGVudC52MS5Wb2RTdW1tYXJ5UgR2b2RzEh8KC25leHRfY3Vyc29yGAMgASgJUgpuZXh0Q3Vyc29yEhkKCGhhc19tb3JlGAQgASgIUgdoYXNNb3JlIlAKGkxpc3RSZWNvbW1lbmRlZFZvZHNSZXF1ZXN0EhUKBnZvZF9pZBgBIAEoA1IFdm9kSWQSGwoJcGFnZV9zaXplGAIgASgFUghwYWdlU2l6ZSJJChtMaXN0UmVjb21tZW5kZWRWb2RzUmVzcG9uc2USKgoEdm9kcxgBIAMoCzIWLmNvbnRlbnQudjEuVm9kU3VtbWFyeVIEdm9kcyJbCh1MaXN0Q2F0ZWdvcnlIaWdobGlnaHRzUmVxdWVzdBIhCgxmaWx0ZXJfYnl0ZXMYASABKAxSC2ZpbHRlckJ5dGVzEhcKB2ZpZWxkXzIYAiABKAVSBmZpZWxkMiIsChNHZXRWb2REZXRhaWxSZXF1ZXN0EhUKBnZvZF9pZBgBIAEoA1IFdm9kSWQiPwoUR2V0Vm9kRGV0YWlsUmVzcG9uc2USJwoDdm9kGAEgASgLMhUuY29udGVudC52MS5Wb2REZXRhaWxSA3ZvZCLaAwoJVm9kRGV0YWlsEhUKBnZvZF9pZBgBIAEoA1IFdm9kSWQSFAoFdGl0bGUYAiABKAlSBXRpdGxlEhQKBWFsaWFzGAMgASgJUgVhbGlhcxIbCgljb3Zlcl91cmwYBCABKAlSCGNvdmVyVXJsEhYKBmdlbnJlcxgFIAEoCVIGZ2VucmVzEhYKBmFjdG9ycxgGIAEoCVIGYWN0b3JzEhwKCWRpcmVjdG9ycxgHIAEoCVIJZGlyZWN0b3JzEhQKBXN0YWZmGAggASgJUgVzdGFmZhIgCgtkZXNjcmlwdGlvbhgKIAEoCVILZGVzY3JpcHRpb24SFgoGcmVnaW9uGAsgASgJUgZyZWdpb24SGgoIbGFuZ3VhZ2UYDCABKAlSCGxhbmd1YWdlEhIKBHllYXIYDSABKAlSBHllYXISMQoGcm91dGVzGBAgAygLMhkuY29udGVudC52MS5QbGF5YmFja1JvdXRlUgZyb3V0ZXMSIwoNY29tbWVudF9jb3VudBgRIAEoBVIMY29tbWVudENvdW50EhYKBnN0YXR1cxgSIAEoCVIGc3RhdHVzEhQKBXNjb3JlGBQgASgCUgVzY29yZRIZCghmaWVsZF8yMRgVIAEoBVIHZmllbGQyMSJTCg1QbGF5YmFja1JvdXRlEhIKBG5hbWUYASABKAlSBG5hbWUSLgoFZ3JvdXAYAiABKAsyGC5jb250ZW50LnYxLkVwaXNvZGVHcm91cFIFZ3JvdXAiigEKDEVwaXNvZGVHcm91cBIZCghncm91cF9pZBgBIAEoA1IHZ3JvdXBJZBIYCgd2ZXJzaW9uGAIgASgJUgd2ZXJzaW9uEi8KCGVwaXNvZGVzGAMgAygLMhMuY29udGVudC52MS5FcGlzb2RlUghlcGlzb2RlcxIUCgViYWRnZRgEIAEoCVIFYmFkZ2UiTwoHRXBpc29kZRISCgRuYW1lGAEgASgJUgRuYW1lEhoKCHJlc291cmNlGAIgASgJUghyZXNvdXJjZRIUCgVpbmRleBgDIAEoBVIFaW5kZXgi9wEKFlBhcnNlUmVzb3VyY2VWMlJlcXVlc3QSGgoIcmVzb3VyY2UYASABKAlSCHJlc291cmNlEjEKBmNsaWVudBgDIAEoCzIZLmNvbnRlbnQudjEuQ2xpZW50Q29udGV4dFIGY2xpZW50Eh0KCnJlcXVlc3RfaWQYBCABKAlSCXJlcXVlc3RJZBIVCgZ2b2RfaWQYBiABKANSBXZvZElkEh0KCnJvdXRlX25hbWUYByABKAlSCXJvdXRlTmFtZRIjCg1lcGlzb2RlX2luZGV4GAggASgFUgxlcGlzb2RlSW5kZXgSFAoFZXh0cmEYCiABKAlSBWV4dHJhIo4BCg1DbGllbnRDb250ZXh0EhoKCHBsYXRmb3JtGAEgASgJUghwbGF0Zm9ybRIlCg5jbGllbnRfdmVyc2lvbhgCIAEoCVINY2xpZW50VmVyc2lvbhIhCgx2ZXJzaW9uX2NvZGUYAyABKAVSC3ZlcnNpb25Db2RlEhcKB2ZpZWxkXzQYBCABKAVSBmZpZWxkNCLcAQoXUGFyc2VSZXNvdXJjZVYyUmVzcG9uc2USEgoEY29kZRgBIAEoBVIEY29kZRIYCgdtZXNzYWdlGAIgASgJUgdtZXNzYWdlEhwKCXRpbWVzdGFtcBgDIAEoA1IJdGltZXN0YW1wEhcKB2ZpZWxkXzQYBCABKAVSBmZpZWxkNBIoCgRwbGF5GAUgASgLMhQuY29udGVudC52MS5QbGF5SW5mb1IEcGxheRIXCgdmaWVsZF82GAYgASgFUgZmaWVsZDYSGQoIZmllbGRfMTEYCyABKAxSB2ZpZWxkMTEiZwoIUGxheUluZm8SEAoDdXJsGAEgASgJUgN1cmwSMAoHaGVhZGVycxgCIAMoCzIWLmNvbnRlbnQudjEuSHR0cEhlYWRlclIHaGVhZGVycxIXCgdmaWVsZF8zGAMgASgFUgZmaWVsZDMiNgoKSHR0cEhlYWRlchISCgRuYW1lGAEgASgJUgRuYW1lEhQKBXZhbHVlGAIgASgJUgV2YWx1ZTKMAgoOQ29udGVudFNlcnZpY2USSwoKU2VhcmNoVm9kcxIdLmNvbnRlbnQudjEuU2VhcmNoVm9kc1JlcXVlc3QaHi5jb250ZW50LnYxLlNlYXJjaFZvZHNSZXNwb25zZRJRCgxHZXRWb2REZXRhaWwSHy5jb250ZW50LnYxLkdldFZvZERldGFpbFJlcXVlc3QaIC5jb250ZW50LnYxLkdldFZvZERldGFpbFJlc3BvbnNlEloKD1BhcnNlUmVzb3VyY2VWMhIiLmNvbnRlbnQudjEuUGFyc2VSZXNvdXJjZVYyUmVxdWVzdBojLmNvbnRlbnQudjEuUGFyc2VSZXNvdXJjZVYyUmVzcG9uc2ViBnByb3RvMwrUAwoSb21vZnVuLWxvZ2luLnByb3RvEgd1c2VyLnYxImUKDExvZ2luUmVxdWVzdBIeCgppZGVudGlmaWVyGAEgASgJUgppZGVudGlmaWVyEhoKCHBhc3N3b3JkGAIgASgJUghwYXNzd29yZBIZCghsb2dpbl9pcBgDIAEoCVIHbG9naW5JcCLAAQoKQXV0aFRva2VucxIhCgxhY2Nlc3NfdG9rZW4YASABKAlSC2FjY2Vzc1Rva2VuEiMKDXJlZnJlc2hfdG9rZW4YAiABKAlSDHJlZnJlc2hUb2tlbhIdCgpleHBpcmVzX2luGAMgASgDUglleHBpcmVzSW4SLAoScmVmcmVzaF9leHBpcmVzX2luGAQgASgDUhByZWZyZXNoRXhwaXJlc0luEh0KCnRva2VuX3R5cGUYBSABKAlSCXRva2VuVHlwZSI8Cg1Mb2dpblJlc3BvbnNlEisKBnRva2VucxgCIAEoCzITLnVzZXIudjEuQXV0aFRva2Vuc1IGdG9rZW5zMkUKC1VzZXJTZXJ2aWNlEjYKBUxvZ2luEhUudXNlci52MS5Mb2dpblJlcXVlc3QaFi51c2VyLnYxLkxvZ2luUmVzcG9uc2ViBnByb3RvMw==",
+    "certificateSha256": "f1fddd8c1138c5ae4477e7794720efb8aaca245c3328a32844a15b0db2de35a9",
+    "tlsServerName": "US"
+  },
+  "searchMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "method": "POST",
+      "url": "https://trans.gavhscnmj.cc:9091/content.v1.ContentService/SearchVods",
+      "bodyType": "protobuf",
+      "body": {
+        "keyword": "@keyword",
+        "page_size": 20
+      }
+    },
+    "listPath": "$.vods[*]",
+    "namePath": "$.title",
+    "sourcePath": "$.vod_id"
+  },
+  "chapterMode": "api",
+  "chapterApiConfig": {
+    "request": {
+      "method": "POST",
+      "url": "https://trans.gavhscnmj.cc:9091/content.v1.ContentService/GetVodDetail",
+      "bodyType": "protobuf",
+      "body": {
+        "vod_id": "@source"
+      }
+    },
+    "format": "nested",
+    "roadsPath": "$.vod.routes[*]",
+    "roadNamePath": "$.name",
+    "episodesPath": "$.group.episodes[*]",
+    "episodeNamePath": "$.name",
+    "episodeUrlPath": "$.resource",
+    "episodePage": {
+      "url": "@episodeUrl",
+      "query": {}
+    },
+    "play": {
+      "request": {
+        "method": "POST",
+        "url": "https://trans.gavhscnmj.cc:9091/content.v1.ContentService/ParseResourceV2",
+        "headers": {
+          "Authorization": "@token"
+        },
+        "bodyType": "protobuf",
+        "body": {
+          "resource": "@episodeUrl"
+        }
+      },
+      "urlPath": "$.play.url"
+    }
+  },
+  "auth": {
+    "enabled": true,
+    "login": {
+      "method": "POST",
+      "url": "https://trans.gavhscnmj.cc:9091/user.v1.UserService/Login",
+      "bodyType": "protobuf",
+      "body": {
+        "identifier": "@username",
+        "password": "@password"
+      }
+    },
+    "tokenPath": "$.tokens.access_token",
+    "headerName": "Authorization",
+    "tokenPrefix": "Bearer "
+  }
+}

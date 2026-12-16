@@ -130,5 +130,9 @@
   "MiFun": {
     "site": "https://ios.mifun.org",
     "mode": "API 搜索 + XPath 章节"
+  },
+  "omofun-app": {
+    "site": "https://omoo.app",
+    "mode": "API"
   }
 }
