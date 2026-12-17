@@ -3,7 +3,7 @@
     "type": "anime",
     "name": "稀饭动漫（新）",
     "author": "小鲸鱼",
-    "version": "1.4",
+    "version": "1.5",
     "muliSources": false,
     "useWebview": false,
     "useNativePlayer": false,
@@ -23,6 +23,7 @@
                 "apikey": "sb_publishable_OBIVAWACIX6lPXrO98_z24_HcsmalkA",
                 "Authorization": "Bearer sb_publishable_OBIVAWACIX6lPXrO98_z24_HcsmalkA"
             },
+            "query": {},
             "bodyType": "json",
             "body": {
                 "search_term": "@keyword",
@@ -43,6 +44,7 @@
                 "apikey": "sb_publishable_OBIVAWACIX6lPXrO98_z24_HcsmalkA",
                 "Authorization": "Bearer sb_publishable_OBIVAWACIX6lPXrO98_z24_HcsmalkA"
             },
+            "query": {},
             "bodyType": "json",
             "body": {
                 "p_id": "@source"
@@ -54,9 +56,68 @@
         "episodesPath": "$.episodes[*]",
         "episodeNamePath": "$.title",
         "episodeUrlPath": "$.id",
+        "playVariables": {
+            "episode_id": "$.episode.id",
+            "source_id": "$.road.id"
+        },
         "episodePage": {
             "url": "https://next.xifanacg.com/anime/@source/play/@episodeUrl",
             "query": {}
+        },
+        "play": {
+            "request": {
+                "method": "POST",
+                "url": "https://api.xifanacg.com/functions/v1/issue-web-playback",
+                "headers": {
+                    "apikey": "sb_publishable_OBIVAWACIX6lPXrO98_z24_HcsmalkA",
+                    "Authorization": "Bearer sb_publishable_OBIVAWACIX6lPXrO98_z24_HcsmalkA"
+                },
+                "query": {},
+                "bodyType": "json",
+                "body": {
+                    "action": "fallback",
+                    "episode_id": "@episode_id",
+                    "source_id": "@source_id"
+                }
+            },
+            "urlPath": "$.url"
         }
+    },
+    "auth": {
+        "enabled": true,
+        "login": {
+            "method": "POST",
+            "url": "https://api.xifanacg.com/auth/v1/token?grant_type=password",
+            "headers": {
+                "apikey": "sb_publishable_OBIVAWACIX6lPXrO98_z24_HcsmalkA",
+                "Authorization": "Bearer sb_publishable_OBIVAWACIX6lPXrO98_z24_HcsmalkA",
+                "Accept": "application/json"
+            },
+            "query": {},
+            "bodyType": "json",
+            "body": {
+                "email": "@username",
+                "password": "@password",
+                "gotrue_meta_security": {}
+            }
+        },
+        "refresh": {
+            "method": "POST",
+            "url": "https://api.xifanacg.com/auth/v1/token?grant_type=refresh_token",
+            "headers": {
+                "apikey": "sb_publishable_OBIVAWACIX6lPXrO98_z24_HcsmalkA",
+                "Authorization": "Bearer sb_publishable_OBIVAWACIX6lPXrO98_z24_HcsmalkA",
+                "Accept": "application/json"
+            },
+            "query": {},
+            "bodyType": "json",
+            "body": {
+                "refresh_token": "@refreshToken"
+            }
+        },
+        "tokenPath": "$.access_token",
+        "refreshTokenPath": "$.refresh_token",
+        "headerName": "Authorization",
+        "tokenPrefix": "Bearer "
     }
 }
