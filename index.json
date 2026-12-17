@@ -288,6 +288,16 @@
     "lastUpdate": 1797256248000
   },
   {
+    "name": "番茄动漫",
+    "author": "小鲸鱼",
+    "type": "混合",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797533972000
+  },
+  {
     "name": "稀饭动漫（新）",
     "author": "小鲸鱼",
     "type": "API",
