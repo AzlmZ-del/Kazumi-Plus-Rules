@@ -328,6 +328,16 @@
     "lastUpdate": 1794171100000
   },
   {
+    "name": "饭团动漫",
+    "author": "小鲸鱼",
+    "type": "XPath",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797527485000
+  },
+  {
     "name": "黑猫动漫",
     "author": "小鲸鱼",
     "type": "XPath",
