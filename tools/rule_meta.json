@@ -107,9 +107,17 @@
     "site": "https://www.bimiacg14.net",
     "mode": "API 搜索 + XPath 章节"
   },
+  "Anime1": {
+    "site": "https://anime1.cc",
+    "mode": "XPath"
+  },
   "Animoe动漫": {
     "site": "https://animoe.org",
     "mode": "API 搜索 + XPath 章节"
+  },
+  "211动漫": {
+    "site": "https://cn.211dm.com",
+    "mode": "XPath"
   },
   "饭团动漫": {
     "site": "https://acgfta.com",
