@@ -312,10 +312,10 @@
     "author": "小鲸鱼",
     "type": "混合",
     "version": "2.7",
-    "directConnection": true,
+    "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1796591815000
+    "lastUpdate": 1797525233000
   },
   {
     "name": "量子资源",
