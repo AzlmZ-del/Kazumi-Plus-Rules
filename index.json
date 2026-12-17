@@ -181,11 +181,11 @@
     "name": "动漫巴士",
     "author": "小鲸鱼",
     "type": "XPath",
-    "version": "1.6",
+    "version": "1.7",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1794175441000
+    "lastUpdate": 1797528254000
   },
   {
     "name": "哔咪动漫",
