@@ -142,5 +142,9 @@
   "吥哩吥哩": {
     "site": "https://www.blbl.tv",
     "mode": "XPath"
+  },
+  "番茄动漫": {
+    "site": "https://www.fqdm.cc",
+    "mode": "API 搜索 + XPath 章节"
   }
 }
