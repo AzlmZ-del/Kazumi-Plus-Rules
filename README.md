@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| 吥哩吥哩 | <https://www.blbl.tv> | XPath | 1.0 | 2026-12-18 |
 | 动漫巴士 | <https://dmbus.cc> | XPath | 1.7 | 2026-12-18 |
 | 饭团动漫 | <https://acgfta.com> | XPath | 1.0 | 2026-12-18 |
 | 路漫漫 | <https://www.lmm21.com> | API 搜索 + XPath 章节 | 2.7 | 2026-12-18 |
