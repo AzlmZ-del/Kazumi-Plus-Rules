@@ -68,7 +68,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 喵次元 | <https://www.miaocy.cc> | XPath | 1.0 | 2026-12-11 |
 | AniWatch | <https://www.aniwatch.top> | API | 1.0 | 2026-12-10 |
 | 次元城 | <https://www.cycani.org> | API | 2.6 | 2026-12-09 |
-| 星之海 | <https://xzhacg.com> | XPath | 1.0 | 2026-12-08 |
 | 月見乃依 | <https://bangumi.nl> | API | 1.0 | 2026-12-08 |
 | 天天动漫 | <https://www.ttdm14.me> | API | 1.0 | 2026-12-01 |
 | omofuna | <https://www.omofuna.com> | XPath | 1.2 | 2026-12-01 |
