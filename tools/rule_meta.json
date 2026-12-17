@@ -111,6 +111,10 @@
     "site": "https://animoe.org",
     "mode": "API 搜索 + XPath 章节"
   },
+  "饭团动漫": {
+    "site": "https://acgfta.com",
+    "mode": "XPath"
+  },
   "NeoSekai": {
     "site": "https://neosek.ai",
     "mode": "API"
