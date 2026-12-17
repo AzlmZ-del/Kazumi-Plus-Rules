@@ -10,7 +10,7 @@
     "usePost": false,
     "useLegacyParser": false,
     "adBlocker": false,
-    "directConnection": true,
+    "directConnection": false,
     "baseURL": "https://www.lmm21.com",
     "userAgent": "",
     "referer": "",
@@ -22,7 +22,8 @@
             "query": {
                 "mid": "1",
                 "wd": "@keyword"
-            }
+            },
+            "bodyType": "none"
         },
         "listPath": "$.list[*]",
         "namePath": "$.name",
