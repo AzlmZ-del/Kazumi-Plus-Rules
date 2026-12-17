@@ -89,6 +89,16 @@
     "lastUpdate": 1797278730000
   },
   {
+    "name": "Mifun-app",
+    "author": "小鲸鱼",
+    "type": "API",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797523257000
+  },
+  {
     "name": "MiliMili",
     "author": "待定",
     "type": "API",
