@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| 稀饭动漫（新） | <https://next.xifanacg.com> | API | 1.5 | 2026-12-17 |
 | omofun-app | <https://omoo.app> | API | 1.0 | 2026-12-16 |
 | Animoe动漫 | <https://animoe.org> | API 搜索 + XPath 章节 | 1.0 | 2026-12-15 |
 | MiFun | <https://ios.mifun.org> | API 搜索 + XPath 章节 | 1.0 | 2026-12-15 |
@@ -85,7 +86,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | Akianime | <https://www.akianime.cc> | XPath | 2.0 | 2026-11-09 |
 | AGE | <https://www.agedm.io> | XPath | 2.3 | 2026-11-09 |
 | 稀饭动漫（旧） | <https://dm1.xfdm.pro> | XPath | 1.7 | 2026-11-09 |
-| 稀饭动漫（新） | <https://next.xifanacg.com> | API | 1.4 | 2026-11-09 |
 | 月之祠 | <https://www.moonci.com> | API 搜索 + XPath 章节 | 1.4 | 2026-11-09 |
 <!-- rules-table:end -->
 
