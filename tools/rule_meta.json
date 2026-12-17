@@ -134,5 +134,9 @@
   "omofun-app": {
     "site": "https://omoo.app",
     "mode": "API"
+  },
+  "Mifun-app": {
+    "site": "http://cn.mymifun.com",
+    "mode": "API"
   }
 }
