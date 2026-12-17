@@ -138,5 +138,9 @@
   "Mifun-app": {
     "site": "http://cn.mymifun.com",
     "mode": "API"
+  },
+  "吥哩吥哩": {
+    "site": "https://www.blbl.tv",
+    "mode": "XPath"
   }
 }
