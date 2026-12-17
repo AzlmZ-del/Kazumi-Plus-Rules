@@ -20,6 +20,16 @@
     "lastUpdate": 1794163332000
   },
   {
+    "name": "Anime1",
+    "author": "小鲸鱼",
+    "type": "XPath",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797534606000
+  },
+  {
     "name": "Animoe动漫",
     "author": "小鲸鱼",
     "type": "混合",
