@@ -228,6 +228,16 @@
     "lastUpdate": 1796939804000
   },
   {
+    "name": "囧次元",
+    "author": "小鲸鱼",
+    "type": "混合",
+    "version": "1.0",
+    "directConnection": true,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797585814000
+  },
+  {
     "name": "大千视界",
     "author": "小鲸鱼",
     "type": "混合",
