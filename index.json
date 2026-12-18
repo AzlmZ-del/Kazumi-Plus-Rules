@@ -50,6 +50,16 @@
     "lastUpdate": 1796844715000
   },
   {
+    "name": "BILFUN",
+    "author": "小鲸鱼",
+    "type": "XPath",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797589789000
+  },
+  {
     "name": "E站弹幕网",
     "author": "小鲸鱼",
     "type": "XPath",
