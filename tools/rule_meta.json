@@ -154,5 +154,9 @@
   "囧次元": {
     "site": "https://www.jcydm1.com",
     "mode": "API 搜索 + XPath 章节"
+  },
+  "BILFUN": {
+    "site": "https://bilfun.cc",
+    "mode": "XPath"
   }
 }
