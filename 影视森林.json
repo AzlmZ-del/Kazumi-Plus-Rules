@@ -1,0 +1,36 @@
+{
+    "api": "9",
+    "type": "anime",
+    "name": "影视森林",
+    "author": "氦喵",
+    "version": "1.0",
+    "muliSources": false,
+    "useWebview": false,
+    "useNativePlayer": false,
+    "usePost": false,
+    "useLegacyParser": false,
+    "adBlocker": false,
+    "directConnection": false,
+    "baseURL": "https://www.hc34567.com",
+    "searchMode": "api",
+    "searchApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://www.hc34567.com/index.php/ajax/suggest",
+            "headers": {},
+            "query": {
+                "mid": "1",
+                "wd": "@keyword"
+            },
+            "bodyType": "none"
+        },
+        "listPath": "$.list[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.id",
+        "sourceTemplate": "https://www.hc34567.com/hcvoddetail/@source.html"
+    },
+    "chapterMode": "xpath",
+    "chapterRoads": "//div[@class='tab-content myui-panel_bd']//ul",
+    "chapterRoadName": "//ul[@class='nav nav-tabs active']/li/a",
+    "chapterResult": "//a"
+}

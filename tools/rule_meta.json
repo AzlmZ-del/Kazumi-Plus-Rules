@@ -186,5 +186,9 @@
   "樱花动漫-xyz": {
     "site": "https://www.yinhuadm.xyz",
     "mode": "API 搜索 + XPath 章节"
+  },
+  "影视森林": {
+    "site": "https://www.hc34567.com",
+    "mode": "API 搜索 + XPath 章节"
   }
 }
