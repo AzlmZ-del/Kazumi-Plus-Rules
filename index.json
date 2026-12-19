@@ -298,6 +298,16 @@
     "lastUpdate": 1796130997000
   },
   {
+    "name": "影视森林",
+    "author": "氦喵",
+    "type": "混合",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797697003000
+  },
+  {
     "name": "月之祠",
     "author": "小鲸鱼",
     "type": "混合",
