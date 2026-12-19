@@ -53,7 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
-| Hanime1 | <https://hanime1.me> | XPath | 0.5 | 2026-12-20 |
+| Hanime1 | <https://hanime1.me> | XPath | 1.0 | 2026-12-20 |
 | giriGiriLove | <https://m3u8.girigirilove.com> | API | 2.8 | 2026-12-20 |
 | BILFUN | <https://bilfun.cc> | XPath | 1.1 | 2026-12-20 |
 | AniWatch | <https://www.aniwatch.top> | API | 1.1 | 2026-12-20 |

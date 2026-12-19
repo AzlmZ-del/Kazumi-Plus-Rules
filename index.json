@@ -73,11 +73,11 @@
     "name": "Hanime1",
     "author": "氦喵",
     "type": "XPath",
-    "version": "0.5",
+    "version": "1.0",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797711001000
+    "lastUpdate": 1797711151000
   },
   {
     "name": "KanAV",
