@@ -400,13 +400,13 @@
   },
   {
     "name": "稀饭动漫（新）",
-    "author": "小鲸鱼",
+    "author": "氦喵",
     "type": "API",
-    "version": "1.5",
+    "version": "1.6",
     "directConnection": true,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797514580000
+    "lastUpdate": 1797714954000
   },
   {
     "name": "稀饭动漫（旧）",
