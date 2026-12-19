@@ -298,6 +298,16 @@
     "lastUpdate": 1796666673000
   },
   {
+    "name": "樱花动漫",
+    "author": "小鲸鱼",
+    "type": "混合",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797660402000
+  },
+  {
     "name": "橘子动漫",
     "author": "小鲸鱼",
     "type": "混合",
