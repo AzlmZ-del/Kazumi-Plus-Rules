@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| 次元方舟 | <https://www.cyfz.org> | API | 1.3 | 2026-12-19 |
 | 兄弟影视 | <https://www.brovod.com> | XPath | 1.0 | 2026-12-19 |
 | 樱花动漫 | <https://www.vdm5.com> | API 搜索 + XPath 章节 | 1.0 | 2026-12-19 |
 | 动漫共和国 | <https://www.dmghg1.com> | XPath | 1.0 | 2026-12-19 |
@@ -73,7 +74,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 哔咪动漫 | <https://www.bimiacg14.net> | API 搜索 + XPath 章节 | 1.0 | 2026-12-15 |
 | MiliMili | <https://milimili.moe> | API | 1.0 | 2026-12-15 |
 | NeoSekai | <https://neosek.ai> | API | 1.0 | 2026-12-15 |
-| 次元方舟 | <https://www.qkacg.top> | API | 1.2 | 2026-12-14 |
 | KanAV | <https://kanav.ad> | API 搜索 + XPath 章节 | 1.0 | 2026-12-13 |
 | 喵次元 | <https://www.miaocy.cc> | XPath | 1.0 | 2026-12-11 |
 | AniWatch | <https://www.aniwatch.top> | API | 1.0 | 2026-12-10 |
