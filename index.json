@@ -101,13 +101,13 @@
   },
   {
     "name": "Mifun-app",
-    "author": "小鲸鱼",
+    "author": "龙娘",
     "type": "API",
     "version": "1.0",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797523257000
+    "lastUpdate": 1797712498000
   },
   {
     "name": "MiliMili",

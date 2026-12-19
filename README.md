@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| Mifun-app | <http://cn.mymifun.com> | API | 1.0 | 2026-12-20 |
 | MiFun | <https://ios.mifun.org> | API 搜索 + XPath 章节 | 1.1 | 2026-12-20 |
 | KanAV | <https://kanav.ad> | API 搜索 + XPath 章节 | 1.1 | 2026-12-20 |
 | Hanime1 | <https://hanime1.me> | XPath | 1.0 | 2026-12-20 |
@@ -79,7 +80,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 动漫巴士 | <https://dmbus.cc> | XPath | 1.7 | 2026-12-18 |
 | 饭团动漫 | <https://acgfta.com> | XPath | 1.0 | 2026-12-18 |
 | 路漫漫 | <https://www.lmm21.com> | API 搜索 + XPath 章节 | 2.7 | 2026-12-18 |
-| Mifun-app | <http://cn.mymifun.com> | API | 1.0 | 2026-12-18 |
 | omofun-app | <https://omoo.app> | API | 1.1 | 2026-12-17 |
 | 稀饭动漫（新） | <https://next.xifanacg.com> | API | 1.5 | 2026-12-17 |
 | 量子资源 | <https://lzizy.net> | API | 1.0 | 2026-12-15 |
