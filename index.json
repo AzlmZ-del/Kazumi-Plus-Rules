@@ -60,16 +60,6 @@
     "lastUpdate": 1797707671000
   },
   {
-    "name": "E站弹幕网",
-    "author": "小鲸鱼",
-    "type": "XPath",
-    "version": "1.9",
-    "directConnection": false,
-    "useNativePlayer": false,
-    "antiCrawlerEnabled": false,
-    "lastUpdate": 1794168604000
-  },
-  {
     "name": "giriGiriLove",
     "author": "小鲸鱼",
     "type": "API",

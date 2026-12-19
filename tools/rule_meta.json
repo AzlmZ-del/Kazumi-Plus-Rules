@@ -51,10 +51,6 @@
     "site": "https://www.sorani.net",
     "mode": "API"
   },
-  "E站弹幕网": {
-    "site": "https://m.ezdmw.org",
-    "mode": "XPath"
-  },
   "giriGiriLove": {
     "site": "https://m3u8.girigirilove.com",
     "mode": "API"

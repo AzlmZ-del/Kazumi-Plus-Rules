@@ -99,7 +99,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | MX动漫 | <https://www.dcc3.com> | XPath | 2.6 | 2026-11-10 |
 | 大千视界 | <https://www.sbdl.cc> | API 搜索 + XPath 章节 | 1.4 | 2026-11-09 |
 | 青空次元 | <https://www.sorani.net> | API | 1.3 | 2026-11-09 |
-| E站弹幕网 | <https://m.ezdmw.org> | XPath | 1.9 | 2026-11-09 |
 | 稀饭动漫（旧） | <https://dm1.xfdm.pro> | XPath | 1.7 | 2026-11-09 |
 | 月之祠 | <https://www.moonci.com> | API 搜索 + XPath 章节 | 1.4 | 2026-11-09 |
 <!-- rules-table:end -->
