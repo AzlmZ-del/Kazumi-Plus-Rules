@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| AniWatch | <https://www.aniwatch.top> | API | 1.1 | 2026-12-20 |
 | Animoe | <https://animoe.org> | API 搜索 + XPath 章节 | 1.1 | 2026-12-20 |
 | Anime1 | <https://anime1.cc> | XPath | 1.1 | 2026-12-20 |
 | Akianime | <https://www.akianime.cc> | XPath | 2.1 | 2026-12-20 |
@@ -84,7 +85,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | NeoSekai | <https://neosek.ai> | API | 1.0 | 2026-12-15 |
 | KanAV | <https://kanav.ad> | API 搜索 + XPath 章节 | 1.0 | 2026-12-13 |
 | 喵次元 | <https://www.miaocy.cc> | XPath | 1.0 | 2026-12-11 |
-| AniWatch | <https://www.aniwatch.top> | API | 1.0 | 2026-12-10 |
 | 次元城 | <https://www.cycani.org> | API | 2.6 | 2026-12-09 |
 | 月見乃依 | <https://bangumi.nl> | API | 1.0 | 2026-12-08 |
 | 天天动漫 | <https://www.ttdm14.me> | API | 1.0 | 2026-12-01 |
