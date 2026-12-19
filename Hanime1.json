@@ -2,8 +2,8 @@
     "api": "9",
     "type": "anime",
     "name": "Hanime1",
-    "author": "小鲸鱼",
-    "version": "0.4",
+    "author": "氦喵",
+    "version": "0.5",
     "muliSources": false,
     "useWebview": false,
     "useNativePlayer": false,
@@ -16,11 +16,11 @@
     "referer": "https://hanime1.me/",
     "searchMode": "xpath",
     "searchURL": "https://hanime1.me/search?query=@keyword&page=1&genre=%E8%A3%8F%E7%95%AA",
-    "searchList": "//a[@href*='/watch?v=']",
-    "searchName": "//div[@class='home-rows-videos-title']",
-    "searchResult": "/self::*",
+    "searchList": "//a[@href*='/watch']",
+    "searchName": "//div[@class*='videos-title']",
+    "searchResult": ".",
     "chapterMode": "xpath",
     "chapterRoads": "//div[@class*='desktop-playlist-flex']//div[@id='playlist-scroll']",
     "chapterRoadName": "//div[@class*='desktop-playlist-flex']//div[@id='playlist-top-block']//a[@href*='playlist?list=']",
-    "chapterResult": "-//h4[@class='video-title']/a"
+    "chapterResult": "-//h4/a"
 }
