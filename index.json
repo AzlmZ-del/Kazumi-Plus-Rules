@@ -1,13 +1,13 @@
 [
   {
     "name": "AGE",
-    "author": "小鲸鱼",
+    "author": "氦喵",
     "type": "XPath",
     "version": "2.3",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1794163130000
+    "lastUpdate": 1797699759000
   },
   {
     "name": "Akianime",
