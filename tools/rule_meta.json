@@ -178,5 +178,9 @@
   "风车动漫": {
     "site": "https://fcdm.org.cn",
     "mode": "API 搜索 + XPath 章节"
+  },
+  "海星动漫": {
+    "site": "https://www.haixingdmx.com",
+    "mode": "XPath"
   }
 }
