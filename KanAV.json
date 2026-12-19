@@ -2,24 +2,29 @@
     "api": "9",
     "type": "anime",
     "name": "KanAV",
-    "version": "1.0",
+    "author": "氦喵",
+    "version": "1.1",
     "muliSources": false,
-    "useWebview": true,
+    "useWebview": false,
     "useNativePlayer": false,
     "usePost": false,
     "useLegacyParser": false,
     "adBlocker": true,
+    "directConnection": false,
     "baseURL": "https://kanav.ad",
+    "userAgent": "",
     "searchMode": "api",
     "searchApiConfig": {
         "request": {
             "method": "GET",
             "url": "https://kanav.ad/index.php/ajax/suggest",
+            "headers": {},
             "query": {
                 "mid": "1",
                 "wd": "@keyword",
                 "limit": 10
-            }
+            },
+            "bodyType": "none"
         },
         "listPath": "$.list[*]",
         "namePath": "$.name",
@@ -28,5 +33,6 @@
     },
     "chapterMode": "xpath",
     "chapterRoads": "//div[@class~='hr-vod']/following-sibling::div",
-    "chapterResult": "/a"
+    "chapterRoadName": "",
+    "chapterResult": "//a"
 }
