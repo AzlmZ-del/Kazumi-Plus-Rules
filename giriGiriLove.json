@@ -2,8 +2,8 @@
     "api": "9",
     "type": "anime",
     "name": "giriGiriLove",
-    "author": "小鲸鱼",
-    "version": "2.7",
+    "author": "氦喵",
+    "version": "2.8",
     "muliSources": false,
     "useWebview": false,
     "useNativePlayer": false,
@@ -19,6 +19,7 @@
         "request": {
             "method": "GET",
             "url": "https://m3u8.girigirilove.com/api.php/Vod/get_list",
+            "headers": {},
             "query": {
                 "vod_name": "@keyword",
                 "offset": 0,
@@ -35,6 +36,7 @@
         "request": {
             "method": "GET",
             "url": "https://m3u8.girigirilove.com/api.php/Vod/get_detail",
+            "headers": {},
             "query": {
                 "vod_id": "@source"
             },
