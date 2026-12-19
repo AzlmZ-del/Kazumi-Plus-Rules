@@ -151,6 +151,10 @@
     "site": "https://www.fqdm.cc",
     "mode": "API 搜索 + XPath 章节"
   },
+  "动漫共和国": {
+    "site": "https://www.dmghg1.com",
+    "mode": "XPath"
+  },
   "囧次元": {
     "site": "https://www.jcydm1.com",
     "mode": "API 搜索 + XPath 章节"
