@@ -1,9 +1,9 @@
 {
     "api": "9",
     "type": "anime",
-    "name": "Animoe动漫",
-    "author": "小鲸鱼",
-    "version": "1.0",
+    "name": "Animoe",
+    "author": "氦喵",
+    "version": "1.1",
     "muliSources": false,
     "useWebview": false,
     "useNativePlayer": false,

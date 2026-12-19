@@ -111,7 +111,7 @@
     "site": "https://anime1.cc",
     "mode": "XPath"
   },
-  "Animoe动漫": {
+  "Animoe": {
     "site": "https://animoe.org",
     "mode": "API 搜索 + XPath 章节"
   },
