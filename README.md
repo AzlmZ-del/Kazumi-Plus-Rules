@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| 海星动漫 | <https://www.haixingdmx.com> | XPath | 1.0 | 2026-12-19 |
 | 风车动漫 | <https://fcdm.org.cn> | API 搜索 + XPath 章节 | 1.1 | 2026-12-19 |
 | 嘀哩嘀哩 | <https://dilidili.io> | XPath | 1.0 | 2026-12-19 |
 | 次元方舟 | <https://www.cyfz.org> | API | 1.3 | 2026-12-19 |

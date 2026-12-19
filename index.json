@@ -358,6 +358,16 @@
     "lastUpdate": 1797668092000
   },
   {
+    "name": "海星动漫",
+    "author": "小鲸鱼",
+    "type": "XPath",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797693225000
+  },
+  {
     "name": "番茄动漫",
     "author": "小鲸鱼",
     "type": "混合",
