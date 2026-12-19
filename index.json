@@ -11,13 +11,13 @@
   },
   {
     "name": "Akianime",
-    "author": "小鲸鱼",
+    "author": "氦喵",
     "type": "XPath",
-    "version": "2.0",
+    "version": "2.1",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1794163332000
+    "lastUpdate": 1797701088000
   },
   {
     "name": "Anime1",

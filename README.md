@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| Akianime | <https://www.akianime.cc> | XPath | 2.1 | 2026-12-20 |
 | AGE | <https://www.agedm.io> | XPath | 2.4 | 2026-12-20 |
 | 动漫MIKU | <https://www.dmmiku.com> |  | 1.0 | 2026-12-20 |
 | 影视森林 | <https://www.hc34567.com> | API 搜索 + XPath 章节 | 1.0 | 2026-12-20 |
@@ -99,7 +100,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 大千视界 | <https://www.sbdl.cc> | API 搜索 + XPath 章节 | 1.4 | 2026-11-09 |
 | 青空次元 | <https://www.sorani.net> | API | 1.3 | 2026-11-09 |
 | E站弹幕网 | <https://m.ezdmw.org> | XPath | 1.9 | 2026-11-09 |
-| Akianime | <https://www.akianime.cc> | XPath | 2.0 | 2026-11-09 |
 | 稀饭动漫（旧） | <https://dm1.xfdm.pro> | XPath | 1.7 | 2026-11-09 |
 | 月之祠 | <https://www.moonci.com> | API 搜索 + XPath 章节 | 1.4 | 2026-11-09 |
 <!-- rules-table:end -->
