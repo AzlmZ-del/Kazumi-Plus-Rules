@@ -258,6 +258,16 @@
     "lastUpdate": 1796939804000
   },
   {
+    "name": "嘀哩嘀哩",
+    "author": "小鲸鱼",
+    "type": "XPath",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797669683000
+  },
+  {
     "name": "囧次元",
     "author": "小鲸鱼",
     "type": "混合",
