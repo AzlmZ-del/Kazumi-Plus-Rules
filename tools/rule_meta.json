@@ -190,5 +190,9 @@
   "影视森林": {
     "site": "https://www.hc34567.com",
     "mode": "API 搜索 + XPath 章节"
+  },
+  "动漫MIKU": {
+    "site": "https://www.dmmiku.com",
+    "mode": "XPath"
   }
 }
