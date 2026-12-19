@@ -2,9 +2,9 @@
     "api": "9",
     "type": "anime",
     "name": "MiFun",
-    "author": "小鲸鱼",
-    "version": "1.0",
-    "muliSources": true,
+    "author": "氦喵",
+    "version": "1.1",
+    "muliSources": false,
     "useWebview": false,
     "useNativePlayer": false,
     "usePost": false,
@@ -12,6 +12,7 @@
     "adBlocker": false,
     "directConnection": false,
     "baseURL": "https://ios.mifun.org",
+    "userAgent": "",
     "searchMode": "api",
     "searchApiConfig": {
         "request": {
@@ -30,7 +31,7 @@
         "sourceTemplate": "https://ios.mifun.org/voddetail/@source/"
     },
     "chapterMode": "xpath",
-    "chapterRoads": "//*[@id='hl-plays-list']",
+    "chapterRoads": "//ul[@id='hl-plays-list']",
     "chapterRoadName": "//a[@class~='hl-tabs-btn']",
-    "chapterResult": "/li/a"
+    "chapterResult": "//a"
 }
