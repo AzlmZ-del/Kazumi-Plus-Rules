@@ -111,13 +111,13 @@
   },
   {
     "name": "MiliMili",
-    "author": "待定",
+    "author": "氦喵",
     "type": "API",
-    "version": "1.0",
+    "version": "1.1",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797273177000
+    "lastUpdate": 1797714574000
   },
   {
     "name": "MuteFun",
