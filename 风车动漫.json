@@ -1,0 +1,36 @@
+{
+    "api": "9",
+    "type": "anime",
+    "name": "风车动漫",
+    "author": "小鲸鱼",
+    "version": "1.0",
+    "muliSources": false,
+    "useWebview": false,
+    "useNativePlayer": false,
+    "usePost": false,
+    "useLegacyParser": false,
+    "adBlocker": false,
+    "directConnection": false,
+    "baseURL": "https://fcdm.org.cn",
+    "searchMode": "api",
+    "searchApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://fcdm.org.cn/index.php/ajax/suggest",
+            "headers": {},
+            "query": {
+                "mid": "1",
+                "wd": "@keyword"
+            },
+            "bodyType": "none"
+        },
+        "listPath": "$.list[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.id",
+        "sourceTemplate": "https://fcdm.org.cn/p/@source/"
+    },
+    "chapterMode": "xpath",
+    "chapterRoads": "//article[@class~='article-content']//div[@class~='vlink']",
+    "chapterRoadName": "//article[@class~='article-content']//h4[@class~='ctitle']/strong",
+    "chapterResult": "//a"
+}

@@ -174,5 +174,9 @@
   "嘀哩嘀哩": {
     "site": "https://dilidili.io",
     "mode": "XPath"
+  },
+  "风车动漫": {
+    "site": "https://fcdm.org.cn",
+    "mode": "API 搜索 + XPath 章节"
   }
 }
