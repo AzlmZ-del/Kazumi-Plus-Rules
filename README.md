@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| KanAV | <https://kanav.ad> | API 搜索 + XPath 章节 | 1.1 | 2026-12-20 |
 | Hanime1 | <https://hanime1.me> | XPath | 1.0 | 2026-12-20 |
 | giriGiriLove | <https://m3u8.girigirilove.com> | API | 2.8 | 2026-12-20 |
 | BILFUN | <https://bilfun.cc> | XPath | 1.1 | 2026-12-20 |
@@ -85,7 +86,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 哔咪动漫 | <https://www.bimiacg14.net> | API 搜索 + XPath 章节 | 1.0 | 2026-12-15 |
 | MiliMili | <https://milimili.moe> | API | 1.0 | 2026-12-15 |
 | NeoSekai | <https://neosek.ai> | API | 1.0 | 2026-12-15 |
-| KanAV | <https://kanav.ad> | API 搜索 + XPath 章节 | 1.0 | 2026-12-13 |
 | 喵次元 | <https://www.miaocy.cc> | XPath | 1.0 | 2026-12-11 |
 | 次元城 | <https://www.cycani.org> | API | 2.6 | 2026-12-09 |
 | 月見乃依 | <https://bangumi.nl> | API | 1.0 | 2026-12-08 |
