@@ -170,5 +170,9 @@
   "兄弟影视": {
     "site": "https://www.brovod.com",
     "mode": "XPath"
+  },
+  "嘀哩嘀哩": {
+    "site": "https://dilidili.io",
+    "mode": "XPath"
   }
 }
