@@ -421,11 +421,11 @@
     "name": "风车动漫",
     "author": "小鲸鱼",
     "type": "混合",
-    "version": "1.0",
+    "version": "1.1",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797673179000
+    "lastUpdate": 1797683569000
   },
   {
     "name": "饭团动漫",
