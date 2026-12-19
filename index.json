@@ -198,6 +198,16 @@
     "lastUpdate": 1794807602000
   },
   {
+    "name": "动漫共和国",
+    "author": "小鲸鱼",
+    "type": "XPath",
+    "version": "1.0",
+    "directConnection": false,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797658588000
+  },
+  {
     "name": "动漫巴士",
     "author": "小鲸鱼",
     "type": "XPath",

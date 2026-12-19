@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| 动漫共和国 | <https://www.dmghg1.com> | XPath | 1.0 | 2026-12-19 |
 | BILFUN | <https://bilfun.cc> | XPath | 1.0 | 2026-12-18 |
 | 囧次元 | <https://www.jcydm1.com> | API 搜索 + XPath 章节 | 1.0 | 2026-12-18 |
 | Anime1 | <https://anime1.cc> | XPath | 1.0 | 2026-12-18 |
