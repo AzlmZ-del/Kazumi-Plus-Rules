@@ -2,8 +2,8 @@
     "api": "9",
     "type": "anime",
     "name": "MiliMili",
-    "author": "待定",
-    "version": "1.0",
+    "author": "氦喵",
+    "version": "1.1",
     "muliSources": false,
     "useWebview": false,
     "useNativePlayer": false,
@@ -11,7 +11,8 @@
     "useLegacyParser": false,
     "adBlocker": false,
     "directConnection": false,
-    "baseURL": "",
+    "baseURL": "https://milimili.moe",
+    "userAgent": "",
     "searchMode": "api",
     "searchApiConfig": {
         "request": {
@@ -53,6 +54,9 @@
         "episodesPath": "$.episodes[*]",
         "episodeNamePath": "$.episodeLabel",
         "episodeUrlPath": "$.ep",
+        "playVariables": {
+            "ep": "$.episode.ep"
+        },
         "play": {
             "request": {
                 "method": "POST",
@@ -63,7 +67,7 @@
                 "query": {},
                 "bodyType": "json",
                 "body": {
-                    "ep": "@episodeUrl"
+                    "ep": "@ep"
                 }
             },
             "urlPath": "$.episode.mediaUrl"
