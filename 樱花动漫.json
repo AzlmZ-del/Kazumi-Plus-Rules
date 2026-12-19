@@ -1,0 +1,36 @@
+{
+    "api": "9",
+    "type": "anime",
+    "name": "樱花动漫",
+    "author": "小鲸鱼",
+    "version": "1.0",
+    "muliSources": false,
+    "useWebview": false,
+    "useNativePlayer": false,
+    "usePost": false,
+    "useLegacyParser": false,
+    "adBlocker": false,
+    "directConnection": false,
+    "baseURL": "https://www.vdm5.com",
+    "searchMode": "api",
+    "searchApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://www.vdm5.com/index.php/ajax/suggest",
+            "headers": {},
+            "query": {
+                "mid": "1",
+                "wd": "@keyword"
+            },
+            "bodyType": "none"
+        },
+        "listPath": "$.list[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.en",
+        "sourceTemplate": "https://www.vdm5.com/vodetail_@source.html"
+    },
+    "chapterMode": "xpath",
+    "chapterRoads": "//div[@class~='playlist']//ul",
+    "chapterRoadName": "//div[@class~='playlist']//h3",
+    "chapterResult": "//a"
+}
