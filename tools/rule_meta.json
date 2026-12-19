@@ -166,5 +166,9 @@
   "樱花动漫": {
     "site": "https://www.vdm5.com",
     "mode": "API 搜索 + XPath 章节"
+  },
+  "兄弟影视": {
+    "site": "https://www.brovod.com",
+    "mode": "XPath"
   }
 }
