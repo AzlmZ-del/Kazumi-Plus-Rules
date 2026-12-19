@@ -182,5 +182,9 @@
   "海星动漫": {
     "site": "https://www.haixingdmx.com",
     "mode": "XPath"
+  },
+  "樱花动漫-xyz": {
+    "site": "https://www.yinhuadm.xyz",
+    "mode": "API 搜索 + XPath 章节"
   }
 }

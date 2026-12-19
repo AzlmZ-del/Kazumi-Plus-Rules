@@ -1,0 +1,36 @@
+{
+    "api": "9",
+    "type": "anime",
+    "name": "樱花动漫-xyz",
+    "author": "氦喵",
+    "version": "1.0",
+    "muliSources": false,
+    "useWebview": false,
+    "useNativePlayer": false,
+    "usePost": false,
+    "useLegacyParser": false,
+    "adBlocker": false,
+    "directConnection": false,
+    "baseURL": "https://www.yinhuadm.xyz",
+    "searchMode": "api",
+    "searchApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://www.yinhuadm.xyz/index.php/ajax/suggest",
+            "headers": {},
+            "query": {
+                "mid": "1",
+                "wd": "@keyword"
+            },
+            "bodyType": "none"
+        },
+        "listPath": "$.list[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.id",
+        "sourceTemplate": "https://www.yinhuadm.xyz/v/@source.html"
+    },
+    "chapterMode": "xpath",
+    "chapterRoads": "//div[@class='module-play-list-content module-play-list-base']",
+    "chapterRoadName": "//div[@class='module-tab-item tab-item']/span",
+    "chapterResult": "//a"
+}
