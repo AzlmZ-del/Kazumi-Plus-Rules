@@ -71,13 +71,13 @@
   },
   {
     "name": "Hanime1",
-    "author": "小鲸鱼",
+    "author": "氦喵",
     "type": "XPath",
-    "version": "0.4",
+    "version": "0.5",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1794400692000
+    "lastUpdate": 1797711001000
   },
   {
     "name": "KanAV",

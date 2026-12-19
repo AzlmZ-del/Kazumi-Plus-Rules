@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| Hanime1 | <https://hanime1.me> | XPath | 0.5 | 2026-12-20 |
 | giriGiriLove | <https://m3u8.girigirilove.com> | API | 2.8 | 2026-12-20 |
 | BILFUN | <https://bilfun.cc> | XPath | 1.1 | 2026-12-20 |
 | AniWatch | <https://www.aniwatch.top> | API | 1.1 | 2026-12-20 |
@@ -92,7 +93,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | omofuna | <https://www.omofuna.com> | XPath | 1.2 | 2026-12-01 |
 | MuteFun | <https://www.mutedm.com> | XPath | 1.6 | 2026-11-18 |
 | 七色番 | <https://www.7sefun.top> | XPath | 1.8 | 2026-11-16 |
-| Hanime1 | <https://hanime1.me> | XPath | 0.4 | 2026-11-11 |
 | omofuni | <https://omofun.in> | XPath | 1.4 | 2026-11-11 |
 | 橘子动漫 | <https://www.mgnacg.com> | API 搜索 + XPath 章节 | 1.4 | 2026-11-11 |
 | 黑猫动漫 | <https://www.baimaodm.com> | XPath | 1.2 | 2026-11-10 |
