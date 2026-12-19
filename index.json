@@ -198,6 +198,16 @@
     "lastUpdate": 1794807602000
   },
   {
+    "name": "兄弟影视",
+    "author": "小鲸鱼",
+    "type": "XPath",
+    "version": "1.0",
+    "directConnection": true,
+    "useNativePlayer": false,
+    "antiCrawlerEnabled": false,
+    "lastUpdate": 1797662027000
+  },
+  {
     "name": "动漫共和国",
     "author": "小鲸鱼",
     "type": "XPath",
