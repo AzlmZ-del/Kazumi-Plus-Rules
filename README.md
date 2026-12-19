@@ -53,7 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
-| AGE | <https://www.agedm.io> | XPath | 2.3 | 2026-12-20 |
+| AGE | <https://www.agedm.io> | XPath | 2.4 | 2026-12-20 |
 | 动漫MIKU | <https://www.dmmiku.com> |  | 1.0 | 2026-12-20 |
 | 影视森林 | <https://www.hc34567.com> | API 搜索 + XPath 章节 | 1.0 | 2026-12-20 |
 | 樱花动漫-xyz | <https://www.yinhuadm.xyz> | API 搜索 + XPath 章节 | 1.0 | 2026-12-19 |

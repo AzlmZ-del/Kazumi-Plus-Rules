@@ -3,11 +3,11 @@
     "name": "AGE",
     "author": "氦喵",
     "type": "XPath",
-    "version": "2.3",
+    "version": "2.4",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797699759000
+    "lastUpdate": 1797699849000
   },
   {
     "name": "Akianime",
