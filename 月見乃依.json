@@ -2,8 +2,8 @@
     "api": "9",
     "type": "anime",
     "name": "月見乃依",
-    "author": "小鲸鱼",
-    "version": "1.0",
+    "author": "氦喵",
+    "version": "1.1",
     "muliSources": true,
     "useWebview": true,
     "useNativePlayer": false,
@@ -18,7 +18,7 @@
     "searchApiConfig": {
         "request": {
             "method": "GET",
-            "url": "https://bangumi.nl/api/animes/search",
+            "url": "https://api.bangumi.nl/animes/search",
             "headers": {
                 "X-Bangumi-App": "client"
             },
@@ -36,10 +36,11 @@
     "chapterApiConfig": {
         "request": {
             "method": "GET",
-            "url": "https://bangumi.nl/api/series/by-anime/@source",
+            "url": "https://api.bangumi.nl/series/by-anime/@source",
             "headers": {
                 "X-Bangumi-App": "client"
             },
+            "query": {},
             "bodyType": "none"
         },
         "format": "nested",
@@ -49,7 +50,8 @@
         "episodeNamePath": "$.name_cn",
         "episodeUrlPath": "$.source_series_id",
         "episodePage": {
-            "url": "https://bangumi.nl/watch/@episodeUrl"
+            "url": "https://bangumi.nl/watch/@episodeUrl",
+            "query": {}
         }
     }
 }
