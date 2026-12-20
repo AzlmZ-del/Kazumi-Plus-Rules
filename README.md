@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| 喵次元 | <https://www.miaocy.cc> | XPath | 1.1 | 2026-12-20 |
 | 次元方舟 | <https://www.cyfz.org> | API | 1.4 | 2026-12-20 |
 | 次元城 | <https://www.cycani.org> | API | 2.7 | 2026-12-20 |
 | 稀饭动漫（新） | <https://next.xifanacg.com> | API | 1.6 | 2026-12-20 |
@@ -87,7 +88,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 量子资源 | <https://lzizy.net> | API | 1.0 | 2026-12-15 |
 | 哔咪动漫 | <https://www.bimiacg14.net> | API 搜索 + XPath 章节 | 1.0 | 2026-12-15 |
 | NeoSekai | <https://neosek.ai> | API | 1.0 | 2026-12-15 |
-| 喵次元 | <https://www.miaocy.cc> | XPath | 1.0 | 2026-12-11 |
 | 月見乃依 | <https://bangumi.nl> | API | 1.0 | 2026-12-08 |
 | 天天动漫 | <https://www.ttdm14.me> | API | 1.0 | 2026-12-01 |
 | omofuna | <https://www.omofuna.com> | XPath | 1.2 | 2026-12-01 |

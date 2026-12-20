@@ -252,11 +252,11 @@
     "name": "喵次元",
     "author": "小鲸鱼",
     "type": "XPath",
-    "version": "1.0",
-    "directConnection": true,
+    "version": "1.1",
+    "directConnection": false,
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1796939804000
+    "lastUpdate": 1797751896000
   },
   {
     "name": "嘀哩嘀哩",
