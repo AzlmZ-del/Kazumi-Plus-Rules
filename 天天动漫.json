@@ -2,8 +2,8 @@
     "api": "9",
     "type": "anime",
     "name": "天天动漫",
-    "author": "小鲸鱼",
-    "version": "1.0",
+    "author": "氦喵",
+    "version": "1.1",
     "muliSources": false,
     "useWebview": false,
     "useNativePlayer": false,
@@ -19,6 +19,7 @@
         "request": {
             "method": "GET",
             "url": "https://www.ttdm14.me/api.php/provide/vod/",
+            "headers": {},
             "query": {
                 "ac": "detail",
                 "wd": "@keyword",
@@ -36,6 +37,7 @@
         "request": {
             "method": "GET",
             "url": "https://www.ttdm14.me/api.php/provide/vod/",
+            "headers": {},
             "query": {
                 "ac": "detail",
                 "ids": "@source"
