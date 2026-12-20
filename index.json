@@ -410,13 +410,13 @@
   },
   {
     "name": "路漫漫",
-    "author": "小鲸鱼",
+    "author": "氦喵",
     "type": "混合",
-    "version": "2.7",
+    "version": "2.8",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797525233000
+    "lastUpdate": 1797756556000
   },
   {
     "name": "量子资源",
