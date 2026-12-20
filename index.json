@@ -360,13 +360,13 @@
   },
   {
     "name": "次元城",
-    "author": "小鲸鱼",
+    "author": "氦喵",
     "type": "API",
-    "version": "2.6",
+    "version": "2.7",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1796831919000
+    "lastUpdate": 1797747735000
   },
   {
     "name": "次元方舟",
