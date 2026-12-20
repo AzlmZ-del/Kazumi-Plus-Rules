@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| 天天动漫 | <https://www.ttdm14.me> | API | 1.1 | 2026-12-20 |
 | 路漫漫 | <https://www.lmm21.com> | API 搜索 + XPath 章节 | 2.8 | 2026-12-20 |
 | 月見乃依 | <https://bangumi.nl> | API | 1.1 | 2026-12-20 |
 | 喵次元 | <https://www.miaocy.cc> | XPath | 1.1 | 2026-12-20 |
@@ -89,7 +90,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 量子资源 | <https://lzizy.net> | API | 1.0 | 2026-12-15 |
 | 哔咪动漫 | <https://www.bimiacg14.net> | API 搜索 + XPath 章节 | 1.0 | 2026-12-15 |
 | NeoSekai | <https://neosek.ai> | API | 1.0 | 2026-12-15 |
-| 天天动漫 | <https://www.ttdm14.me> | API | 1.0 | 2026-12-01 |
 | omofuna | <https://www.omofuna.com> | XPath | 1.2 | 2026-12-01 |
 | MuteFun | <https://www.mutedm.com> | XPath | 1.6 | 2026-11-18 |
 | 七色番 | <https://www.7sefun.top> | XPath | 1.8 | 2026-11-16 |

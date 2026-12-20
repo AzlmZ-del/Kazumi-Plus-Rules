@@ -290,13 +290,13 @@
   },
   {
     "name": "天天动漫",
-    "author": "小鲸鱼",
+    "author": "氦喵",
     "type": "API",
-    "version": "1.0",
+    "version": "1.1",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1796130997000
+    "lastUpdate": 1797757070000
   },
   {
     "name": "影视森林",
