@@ -180,13 +180,13 @@
   },
   {
     "name": "七色番",
-    "author": "小鲸鱼",
-    "type": "XPath",
-    "version": "1.8",
+    "author": "氦喵",
+    "type": "混合",
+    "version": "1.9",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1794807602000
+    "lastUpdate": 1797791043000
   },
   {
     "name": "兄弟影视",

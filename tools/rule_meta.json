@@ -29,7 +29,7 @@
   },
   "七色番": {
     "site": "https://www.7sefun.top",
-    "mode": "XPath"
+    "mode": "API 搜索 + XPath 章节"
   },
   "Akianime": {
     "site": "https://www.akianime.cc",
@@ -190,5 +190,9 @@
   "动漫MIKU": {
     "site": "https://www.dmmiku.com",
     "mode": "XPath"
+  },
+  "恋漫": {
+    "site": "https://api.lmman.top",
+    "mode": "API"
   }
 }
