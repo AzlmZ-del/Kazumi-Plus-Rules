@@ -141,13 +141,13 @@
   },
   {
     "name": "MX动漫",
-    "author": "小鲸鱼",
+    "author": "氦喵",
     "type": "XPath",
-    "version": "2.6",
+    "version": "2.7",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1794318309000
+    "lastUpdate": 1797834943000
   },
   {
     "name": "NeoSekai",
