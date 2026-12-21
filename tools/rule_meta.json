@@ -59,9 +59,9 @@
     "site": "https://www.lmm21.com",
     "mode": "API 搜索 + XPath 章节"
   },
-  "橘子动漫": {
+  "MIKAN": {
     "site": "https://www.mgnacg.com",
-    "mode": "API 搜索 + XPath 章节"
+    "mode": "API"
   },
   "MuteFun": {
     "site": "https://www.mutedm.com",

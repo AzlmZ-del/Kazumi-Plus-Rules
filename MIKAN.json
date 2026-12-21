@@ -1,0 +1,62 @@
+{
+    "api": "9",
+    "type": "anime",
+    "name": "MIKAN",
+    "author": "氦喵",
+    "version": "1.5",
+    "muliSources": false,
+    "useWebview": false,
+    "useNativePlayer": false,
+    "usePost": false,
+    "useLegacyParser": false,
+    "adBlocker": false,
+    "directConnection": false,
+    "baseURL": "https://www.mgnacg.com",
+    "userAgent": "",
+    "referer": "",
+    "searchMode": "api",
+    "searchApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://www.mgnacg.com/api/v1/anime",
+            "headers": {},
+            "query": {
+                "q": "@keyword"
+            },
+            "bodyType": "none"
+        },
+        "listPath": "$.items[*]",
+        "namePath": "$.title",
+        "sourcePath": "$.id"
+    },
+    "chapterMode": "api",
+    "chapterApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://www.mgnacg.com/api/v1/anime/@source",
+            "headers": {},
+            "query": {},
+            "bodyType": "none"
+        },
+        "format": "nested",
+        "roadsPath": "",
+        "roadNamePath": "",
+        "episodesPath": "$.episodes[*]",
+        "episodeNamePath": "$.title",
+        "episodeUrlPath": "$.ep_no",
+        "episodePage": {
+            "url": "https://www.mgnacg.com/api/v1/anime/@source/play/@episodeUrl",
+            "query": {}
+        },
+        "play": {
+            "request": {
+                "method": "GET",
+                "url": "",
+                "headers": {},
+                "query": {},
+                "bodyType": "none"
+            },
+            "urlPath": "$.default_url"
+        }
+    }
+}
