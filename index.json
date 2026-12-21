@@ -290,13 +290,13 @@
   },
   {
     "name": "大千视界",
-    "author": "小鲸鱼",
+    "author": "氦喵",
     "type": "混合",
-    "version": "1.4",
+    "version": "1.5",
     "directConnection": true,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1794177362000
+    "lastUpdate": 1797835717000
   },
   {
     "name": "天天动漫",
