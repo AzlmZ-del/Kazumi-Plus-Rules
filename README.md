@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| 嘀哩嘀哩 | <https://dilidili.io> | XPath | 1.1 | 2026-12-21 |
 | 大千视界 | <https://www.sbdl.cc> | API 搜索 + XPath 章节 | 1.5 | 2026-12-21 |
 | MX动漫 | <https://www.880nnn.com> | XPath | 2.7 | 2026-12-21 |
 | 黑猫动漫 | <https://www.bmddm.com> | XPath | 1.3 | 2026-12-21 |
@@ -82,7 +83,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 樱花动漫-xyz | <https://www.yinhuadm.xyz> | API 搜索 + XPath 章节 | 1.0 | 2026-12-19 |
 | 海星动漫 | <https://www.haixingdmx.com> | XPath | 1.0 | 2026-12-19 |
 | 风车动漫 | <https://fcdm.org.cn> | API 搜索 + XPath 章节 | 1.1 | 2026-12-19 |
-| 嘀哩嘀哩 | <https://dilidili.io> | XPath | 1.0 | 2026-12-19 |
 | 兄弟影视 | <https://www.brovod.com> | XPath | 1.0 | 2026-12-19 |
 | 樱花动漫 | <https://www.vdm5.com> | API 搜索 + XPath 章节 | 1.0 | 2026-12-19 |
 | 动漫共和国 | <https://www.dmghg1.com> | XPath | 1.0 | 2026-12-19 |
