@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| 黑猫动漫 | <https://www.bmddm.com> | XPath | 1.3 | 2026-12-21 |
 | MIKAN | <https://www.mgnacg.com> | API | 1.5 | 2026-12-21 |
 | 七色番 | <https://www.7sefun.top> | API 搜索 + XPath 章节 | 1.9 | 2026-12-21 |
 | 天天动漫 | <https://www.ttdm14.me> | API | 1.1 | 2026-12-20 |
@@ -95,7 +96,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | omofuna | <https://www.omofuna.com> | XPath | 1.2 | 2026-12-01 |
 | MuteFun | <https://www.mutedm.com> | XPath | 1.6 | 2026-11-18 |
 | omofuni | <https://omofun.in> | XPath | 1.4 | 2026-11-11 |
-| 黑猫动漫 | <https://www.baimaodm.com> | XPath | 1.2 | 2026-11-10 |
 | MX动漫 | <https://www.dcc3.com> | XPath | 2.6 | 2026-11-10 |
 | 大千视界 | <https://www.sbdl.cc> | API 搜索 + XPath 章节 | 1.4 | 2026-11-09 |
 | 青空次元 | <https://www.sorani.net> | API | 1.3 | 2026-11-09 |
