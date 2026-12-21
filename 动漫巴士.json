@@ -2,14 +2,14 @@
     "api": "9",
     "type": "anime",
     "name": "动漫巴士",
-    "author": "小鲸鱼",
-    "version": "1.7",
+    "author": "氦喵",
+    "version": "1.8",
     "muliSources": false,
     "useWebview": false,
     "useNativePlayer": false,
     "usePost": false,
     "useLegacyParser": false,
-    "adBlocker": true,
+    "adBlocker": false,
     "directConnection": false,
     "baseURL": "https://dmbus.cc",
     "userAgent": "",
@@ -22,5 +22,5 @@
     "chapterMode": "xpath",
     "chapterRoads": "//ul[@class*='play_list']",
     "chapterRoadName": "//ul[@class*='play_from']/li",
-    "chapterResult": "-//li/a"
+    "chapterResult": "-//a"
 }
