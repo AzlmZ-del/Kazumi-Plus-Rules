@@ -230,13 +230,13 @@
   },
   {
     "name": "动漫巴士",
-    "author": "小鲸鱼",
+    "author": "氦喵",
     "type": "XPath",
-    "version": "1.7",
+    "version": "1.8",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797528254000
+    "lastUpdate": 1797836501000
   },
   {
     "name": "吥哩吥哩",

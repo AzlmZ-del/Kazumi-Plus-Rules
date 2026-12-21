@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| 动漫巴士 | <https://dmbus.cc> | XPath | 1.8 | 2026-12-21 |
 | 嘀哩嘀哩 | <https://dilidili.io> | XPath | 1.1 | 2026-12-21 |
 | 大千视界 | <https://www.sbdl.cc> | API 搜索 + XPath 章节 | 1.5 | 2026-12-21 |
 | MX动漫 | <https://www.880nnn.com> | XPath | 2.7 | 2026-12-21 |
@@ -89,7 +90,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 囧次元 | <https://www.jcydm1.com> | API 搜索 + XPath 章节 | 1.0 | 2026-12-18 |
 | 番茄动漫 | <https://www.fqdm.cc> | API 搜索 + XPath 章节 | 1.0 | 2026-12-18 |
 | 吥哩吥哩 | <https://www.blbl.tv> | XPath | 1.0 | 2026-12-18 |
-| 动漫巴士 | <https://dmbus.cc> | XPath | 1.7 | 2026-12-18 |
 | 饭团动漫 | <https://acgfta.com> | XPath | 1.0 | 2026-12-18 |
 | omofun-app | <https://omoo.app> | API | 1.1 | 2026-12-17 |
 | 量子资源 | <https://lzizy.net> | API | 1.0 | 2026-12-15 |
