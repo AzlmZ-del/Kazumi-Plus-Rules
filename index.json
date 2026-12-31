@@ -280,13 +280,13 @@
   },
   {
     "name": "囧次元",
-    "author": "小鲸鱼",
+    "author": "氦喵",
     "type": "混合",
-    "version": "1.0",
+    "version": "1.1",
     "directConnection": true,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797585814000
+    "lastUpdate": 1798751819000
   },
   {
     "name": "大千视界",
