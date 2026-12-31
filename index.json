@@ -402,11 +402,11 @@
     "name": "稀饭动漫（新）",
     "author": "氦喵",
     "type": "API",
-    "version": "1.7",
+    "version": "1.8",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1798649932000
+    "lastUpdate": 1798750361000
   },
   {
     "name": "路漫漫",
