@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| 喵次元 | <https://www.miaocy.cc> | XPath | 1.2 | 2027-01-01 |
 | 番茄动漫 | <https://www.fqdm.cc> | API 搜索 + XPath 章节 | 1.1 | 2027-01-01 |
 | 吥哩吥哩 | <https://www.blbl.tv> | XPath | 1.1 | 2027-01-01 |
 | 饭团动漫 | <https://acgfta.com> | XPath | 1.1 | 2027-01-01 |
@@ -79,7 +80,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 天天动漫 | <https://www.ttdm14.me> | API | 1.1 | 2026-12-20 |
 | 路漫漫 | <https://www.lmm21.com> | API 搜索 + XPath 章节 | 2.8 | 2026-12-20 |
 | 月見乃依 | <https://bangumi.nl> | API | 1.1 | 2026-12-20 |
-| 喵次元 | <https://www.miaocy.cc> | XPath | 1.1 | 2026-12-20 |
 | 次元方舟 | <https://www.cyfz.org> | API | 1.4 | 2026-12-20 |
 | MiliMili | <https://milimili.moe> | API | 1.1 | 2026-12-20 |
 | Mifun-app | <http://cn.mymifun.com> | API | 1.0 | 2026-12-20 |
