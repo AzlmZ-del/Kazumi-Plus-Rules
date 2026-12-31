@@ -309,16 +309,6 @@
     "lastUpdate": 1797697003000
   },
   {
-    "name": "月之祠",
-    "author": "小鲸鱼",
-    "type": "混合",
-    "version": "1.4",
-    "directConnection": false,
-    "useNativePlayer": false,
-    "antiCrawlerEnabled": false,
-    "lastUpdate": 1794160064000
-  },
-  {
     "name": "月見乃依",
     "author": "氦喵",
     "type": "API",

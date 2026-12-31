@@ -98,7 +98,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | omofuna | <https://www.omofuna.com> | XPath | 1.2 | 2026-12-01 |
 | MuteFun | <https://www.mutedm.com> | XPath | 1.6 | 2026-11-18 |
 | omofuni | <https://omofun.in> | XPath | 1.4 | 2026-11-11 |
-| 月之祠 | <https://www.moonci.com> | API 搜索 + XPath 章节 | 1.4 | 2026-11-09 |
 <!-- rules-table:end -->
 
 ## 与官方版的兼容性
