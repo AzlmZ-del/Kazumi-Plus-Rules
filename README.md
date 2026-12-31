@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| 青空次元 | <https://www.sorani.net> | API | 1.4 | 2026-12-31 |
 | 稀饭动漫（新） | <https://next.xifanacg.com> | API | 1.7 | 2026-12-31 |
 | 动漫巴士 | <https://dmbus.cc> | XPath | 1.8 | 2026-12-21 |
 | 嘀哩嘀哩 | <https://dilidili.io> | XPath | 1.1 | 2026-12-21 |
@@ -98,7 +99,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | omofuna | <https://www.omofuna.com> | XPath | 1.2 | 2026-12-01 |
 | MuteFun | <https://www.mutedm.com> | XPath | 1.6 | 2026-11-18 |
 | omofuni | <https://omofun.in> | XPath | 1.4 | 2026-11-11 |
-| 青空次元 | <https://www.sorani.net> | API | 1.3 | 2026-11-09 |
 | 月之祠 | <https://www.moonci.com> | API 搜索 + XPath 章节 | 1.4 | 2026-11-09 |
 <!-- rules-table:end -->
 
