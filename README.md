@@ -97,7 +97,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 哔咪动漫 | <https://www.bimiacg14.net> | API 搜索 + XPath 章节 | 1.0 | 2026-12-15 |
 | NeoSekai | <https://neosek.ai> | API | 1.0 | 2026-12-15 |
 | omofuna | <https://www.omofuna.com> | XPath | 1.2 | 2026-12-01 |
-| MuteFun | <https://www.mutedm.com> | XPath | 1.6 | 2026-11-18 |
 <!-- rules-table:end -->
 
 ## 与官方版的兼容性

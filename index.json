@@ -130,16 +130,6 @@
     "lastUpdate": 1797714574000
   },
   {
-    "name": "MuteFun",
-    "author": "小鲸鱼",
-    "type": "XPath",
-    "version": "1.6",
-    "directConnection": false,
-    "useNativePlayer": false,
-    "antiCrawlerEnabled": true,
-    "lastUpdate": 1794945607000
-  },
-  {
     "name": "MX动漫",
     "author": "氦喵",
     "type": "XPath",
