@@ -2,8 +2,8 @@
     "api": "10",
     "type": "anime",
     "name": "omofun-app",
-    "author": "小鲸鱼",
-    "version": "1.1",
+    "author": "龙娘",
+    "version": "1.2",
     "muliSources": false,
     "useWebview": false,
     "useNativePlayer": false,
@@ -17,11 +17,15 @@
         "certificateSha256": "f1fddd8c1138c5ae4477e7794720efb8aaca245c3328a32844a15b0db2de35a9",
         "tlsServerName": "US"
     },
+    "userAgent": "",
+    "referer": "",
     "searchMode": "api",
     "searchApiConfig": {
         "request": {
             "method": "POST",
             "url": "https://trans.gavhscnmj.cc:9091/content.v1.ContentService/SearchVods",
+            "headers": {},
+            "query": {},
             "bodyType": "protobuf",
             "body": {
                 "keyword": "@keyword",
@@ -37,6 +41,8 @@
         "request": {
             "method": "POST",
             "url": "https://trans.gavhscnmj.cc:9091/content.v1.ContentService/GetVodDetail",
+            "headers": {},
+            "query": {},
             "bodyType": "protobuf",
             "body": {
                 "vod_id": "@source"
@@ -59,6 +65,7 @@
                 "headers": {
                     "Authorization": "@token"
                 },
+                "query": {},
                 "bodyType": "protobuf",
                 "body": {
                     "resource": "@episodeUrl"
@@ -69,9 +76,16 @@
     },
     "auth": {
         "enabled": true,
+        "policy": {
+            "search": "none",
+            "chapter": "none",
+            "play": "required"
+        },
         "login": {
             "method": "POST",
             "url": "https://trans.gavhscnmj.cc:9091/user.v1.UserService/Login",
+            "headers": {},
+            "query": {},
             "bodyType": "protobuf",
             "body": {
                 "identifier": "@username",
@@ -81,6 +95,8 @@
         "refresh": {
             "method": "POST",
             "url": "https://trans.gavhscnmj.cc:9091/user.v1.UserService/RefreshToken",
+            "headers": {},
+            "query": {},
             "bodyType": "protobuf",
             "body": {
                 "refresh_token": "@refreshToken"
