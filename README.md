@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| 海星动漫 | <https://www.haixingdmx.com> | XPath | 1.1 | 2027-01-01 |
 | 风车动漫 | <https://fcdm.org.cn> | API 搜索 + XPath 章节 | 1.2 | 2027-01-01 |
 | 樱花动漫 | <https://www.vdm5.com> | API 搜索 + XPath 章节 | 1.1 | 2027-01-01 |
 | 动漫共和国 | <https://www.dmghg1.com> | XPath | 1.1 | 2027-01-01 |
@@ -88,7 +89,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 动漫MIKU | <https://www.dmmiku.com> | XPath | 1.0 | 2026-12-20 |
 | 影视森林 | <https://www.hc34567.com> | API 搜索 + XPath 章节 | 1.0 | 2026-12-20 |
 | 樱花动漫-xyz | <https://www.yinhuadm.xyz> | API 搜索 + XPath 章节 | 1.0 | 2026-12-19 |
-| 海星动漫 | <https://www.haixingdmx.com> | XPath | 1.0 | 2026-12-19 |
 | 番茄动漫 | <https://www.fqdm.cc> | API 搜索 + XPath 章节 | 1.0 | 2026-12-18 |
 | 吥哩吥哩 | <https://www.blbl.tv> | XPath | 1.0 | 2026-12-18 |
 | 饭团动漫 | <https://acgfta.com> | XPath | 1.0 | 2026-12-18 |
