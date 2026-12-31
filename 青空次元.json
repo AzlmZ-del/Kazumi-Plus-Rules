@@ -2,8 +2,8 @@
     "api": "9",
     "type": "anime",
     "name": "青空次元",
-    "author": "小鲸鱼",
-    "version": "1.3",
+    "author": "氦喵",
+    "version": "1.4",
     "muliSources": false,
     "useWebview": false,
     "useNativePlayer": false,
@@ -19,6 +19,7 @@
         "request": {
             "method": "GET",
             "url": "https://api.sorani.cc/sorani-cms/api/video",
+            "headers": {},
             "query": {
                 "page": 1,
                 "size": 50,
@@ -26,7 +27,8 @@
                 "enabled": true,
                 "sortMode": "latest",
                 "sortDesc": false
-            }
+            },
+            "bodyType": "none"
         },
         "listPath": "$.data.records[*]",
         "namePath": "$.title",
@@ -36,7 +38,10 @@
     "chapterApiConfig": {
         "request": {
             "method": "GET",
-            "url": "https://api.sorani.cc/sorani-cms/api/video/@source"
+            "url": "https://api.sorani.cc/sorani-cms/api/video/@source",
+            "headers": {},
+            "query": {},
+            "bodyType": "none"
         },
         "format": "nested",
         "roadsPath": "$.data",
@@ -44,9 +49,45 @@
         "episodesPath": "$.episodes[*]",
         "episodeNamePath": "$.episodeLabel",
         "episodeUrlPath": "$.episodeOrder",
+        "playVariables": {
+            "episodeId": "$.episode.episodeId"
+        },
         "episodePage": {
             "url": "https://www.sorani.net/anime/mal/@source/episode/@episodeUrl",
             "query": {}
+        },
+        "play": {
+            "request": {
+                "method": "GET",
+                "url": "https://api.sorani.cc/sorani-cms/api/video/episode/@episodeId/play",
+                "headers": {},
+                "query": {
+                    "lineCode": "anime_jp_m3u8"
+                },
+                "bodyType": "none"
+            },
+            "urlPath": "$.data.playUrl"
         }
+    },
+    "auth": {
+        "enabled": true,
+        "policy": {
+            "search": "optional",
+            "chapter": "optional",
+            "play": "required"
+        },
+        "refresh": {
+            "method": "POST",
+            "url": "https://api.sorani.cc/sorani-cms/api/auth/refresh",
+            "headers": {
+                "Authorization": "Bearer @refreshToken"
+            },
+            "query": {},
+            "bodyType": "none"
+        },
+        "tokenPath": "$.data.token",
+        "refreshTokenPath": "$.data.refreshToken",
+        "headerName": "Authorization",
+        "tokenPrefix": "Bearer "
     }
 }
