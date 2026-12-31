@@ -180,13 +180,13 @@
   },
   {
     "name": "omofuni",
-    "author": "小鲸鱼",
+    "author": "氦喵",
     "type": "XPath",
-    "version": "1.4",
+    "version": "1.5",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1794352719000
+    "lastUpdate": 1798754355000
   },
   {
     "name": "七色番",
