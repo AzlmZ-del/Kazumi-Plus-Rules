@@ -160,15 +160,6 @@
     "lastUpdate": 1798751313000
   },
   {
-    "name": "omofuna",
-    "author": "AzlmZ-del",
-    "type": "XPath",
-    "version": "1.2",
-    "useNativePlayer": false,
-    "antiCrawlerEnabled": true,
-    "lastUpdate": 1796058034000
-  },
-  {
     "name": "omofuni",
     "author": "氦喵",
     "type": "XPath",
