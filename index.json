@@ -362,11 +362,11 @@
     "name": "次元城",
     "author": "氦喵",
     "type": "API",
-    "version": "2.7",
+    "version": "2.8",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797747735000
+    "lastUpdate": 1798750174000
   },
   {
     "name": "次元方舟",
