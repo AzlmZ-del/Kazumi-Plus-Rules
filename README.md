@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| NeoSekai | <https://neosek.ai> | API | 1.1 | 2027-01-01 |
 | omofuni | <https://omofun.in> | XPath | 1.5 | 2027-01-01 |
 | 海星动漫 | <https://www.haixingdmx.com> | XPath | 1.1 | 2027-01-01 |
 | 风车动漫 | <https://fcdm.org.cn> | API 搜索 + XPath 章节 | 1.2 | 2027-01-01 |
@@ -95,7 +96,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 饭团动漫 | <https://acgfta.com> | XPath | 1.0 | 2026-12-18 |
 | 量子资源 | <https://lzizy.net> | API | 1.0 | 2026-12-15 |
 | 哔咪动漫 | <https://www.bimiacg14.net> | API 搜索 + XPath 章节 | 1.0 | 2026-12-15 |
-| NeoSekai | <https://neosek.ai> | API | 1.0 | 2026-12-15 |
 <!-- rules-table:end -->
 
 ## 与官方版的兼容性
