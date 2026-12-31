@@ -221,13 +221,13 @@
   },
   {
     "name": "哔咪动漫",
-    "author": "小鲸鱼",
+    "author": "氦喵",
     "type": "混合",
-    "version": "1.0",
+    "version": "1.1",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797273916000
+    "lastUpdate": 1798755567000
   },
   {
     "name": "喵次元",
