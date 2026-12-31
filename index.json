@@ -220,13 +220,13 @@
   },
   {
     "name": "动漫共和国",
-    "author": "小鲸鱼",
+    "author": "氦喵",
     "type": "XPath",
-    "version": "1.0",
+    "version": "1.1",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797658588000
+    "lastUpdate": 1798752076000
   },
   {
     "name": "动漫巴士",
