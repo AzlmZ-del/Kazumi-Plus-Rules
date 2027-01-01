@@ -132,7 +132,8 @@
   },
   "MiliMili": {
     "site": "https://milimili.moe",
-    "mode": "API"
+    "mode": "API",
+    "lastVerified": "2027-01-01"
   },
   "量子资源": {
     "site": "https://lzizy.net",
