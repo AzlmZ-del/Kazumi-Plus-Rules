@@ -113,11 +113,11 @@
     "name": "MIKAN",
     "author": "氦喵",
     "type": "API",
-    "version": "1.5",
-    "directConnection": false,
+    "version": "1.6",
+    "directConnection": true,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797832137000
+    "lastUpdate": 1798784480000
   },
   {
     "name": "MiliMili",
