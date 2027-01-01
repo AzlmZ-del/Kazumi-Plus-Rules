@@ -36,8 +36,9 @@
     "mode": "XPath"
   },
   "黑猫动漫": {
-    "site": "https://www.bmddm.com",
-    "mode": "XPath"
+    "site": "https://www.bmdmx.com",
+    "mode": "XPath",
+    "lastVerified": "2027-01-01"
   },
   "大千视界": {
     "site": "https://www.sbdl.cc",
