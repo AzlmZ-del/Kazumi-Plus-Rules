@@ -180,16 +180,6 @@
     "lastUpdate": 1797791594000
   },
   {
-    "name": "动漫MIKU",
-    "author": "氦喵",
-    "type": "XPath",
-    "version": "1.0",
-    "directConnection": false,
-    "useNativePlayer": false,
-    "antiCrawlerEnabled": false,
-    "lastUpdate": 1797699496000
-  },
-  {
     "name": "动漫共和国",
     "author": "氦喵",
     "type": "XPath",
