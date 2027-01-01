@@ -177,7 +177,8 @@
   },
   "BILFUN": {
     "site": "https://bilfun.cc",
-    "mode": "XPath"
+    "mode": "XPath",
+    "lastVerified": "2027-01-01"
   },
   "樱花动漫": {
     "site": "https://www.vdm5.com",
