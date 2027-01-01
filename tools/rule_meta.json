@@ -172,7 +172,8 @@
   },
   "嘀哩嘀哩": {
     "site": "https://dilidili.io",
-    "mode": "XPath"
+    "mode": "XPath",
+    "lastVerified": "2027-01-01"
   },
   "风车动漫": {
     "site": "https://fcdm.org.cn",
