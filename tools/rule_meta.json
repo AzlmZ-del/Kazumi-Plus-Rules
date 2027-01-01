@@ -62,7 +62,8 @@
   },
   "路漫漫": {
     "site": "https://www.lmm21.com",
-    "mode": "API 搜索 + XPath 章节"
+    "mode": "API 搜索 + XPath 章节",
+    "lastVerified": "2027-01-01"
   },
   "MIKAN": {
     "site": "https://www.mgnacg.com",
