@@ -29,7 +29,8 @@
   },
   "七色番": {
     "site": "https://www.7sefun.top",
-    "mode": "API 搜索 + XPath 章节"
+    "mode": "API 搜索 + XPath 章节",
+    "lastVerified": "2027-01-01"
   },
   "Akianime": {
     "site": "https://www.akianime.cc",
