@@ -1,7 +1,8 @@
 {
   "AGE": {
     "site": "https://www.agedm.io",
-    "mode": "XPath"
+    "mode": "XPath",
+    "lastVerified": "2027-01-01"
   },
   "omofuni": {
     "site": "https://omofun.in",

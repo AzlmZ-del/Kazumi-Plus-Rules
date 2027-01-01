@@ -92,7 +92,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | Animoe | <https://animoe.org> | API 搜索 + XPath 章节 | 1.1 | 2026-12-20 | 2026-12-20 |
 | Anime1 | <https://anime1.cc> | XPath | 1.1 | 2026-12-20 | 2026-12-20 |
 | Akianime | <https://www.akianime.cc> | XPath | 2.1 | 2026-12-20 | 2026-12-20 |
-| AGE | <https://www.agedm.io> | XPath | 2.4 | 2026-12-20 | 2026-12-20 |
+| AGE | <https://www.agedm.io> | XPath | 2.4 | 2026-12-20 | 2027-01-01 |
 | 动漫MIKU | <https://www.dmmiku.com> | XPath | 1.0 | 2026-12-20 | 2026-12-20 |
 | 影视森林 | <https://www.hc34567.com> | API 搜索 + XPath 章节 | 1.0 | 2026-12-20 | 2026-12-20 |
 | 樱花动漫-xyz | <https://www.yinhuadm.xyz> | API 搜索 + XPath 章节 | 1.0 | 2026-12-19 | 2026-12-19 |
