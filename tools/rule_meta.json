@@ -49,7 +49,8 @@
   },
   "青空次元": {
     "site": "https://www.sorani.net",
-    "mode": "API"
+    "mode": "API",
+    "lastVerified": "2027-01-01"
   },
   "giriGiriLove": {
     "site": "https://m3u8.girigirilove.com",
