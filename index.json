@@ -133,11 +133,11 @@
     "name": "MX动漫",
     "author": "氦喵",
     "type": "XPath",
-    "version": "2.7",
+    "version": "2.8",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797834943000
+    "lastUpdate": 1798782200000
   },
   {
     "name": "NeoSekai",
