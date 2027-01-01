@@ -45,7 +45,8 @@
   },
   "动漫巴士": {
     "site": "https://dmbus.cc",
-    "mode": "XPath"
+    "mode": "API 搜索 + XPath 章节",
+    "lastVerified": "2027-01-01"
   },
   "青空次元": {
     "site": "https://www.sorani.net",

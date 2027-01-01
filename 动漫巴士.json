@@ -3,7 +3,7 @@
     "type": "anime",
     "name": "动漫巴士",
     "author": "氦喵",
-    "version": "1.8",
+    "version": "1.9",
     "muliSources": false,
     "useWebview": false,
     "useNativePlayer": false,
@@ -14,11 +14,23 @@
     "baseURL": "https://dmbus.cc",
     "userAgent": "",
     "referer": "",
-    "searchMode": "xpath",
-    "searchURL": "https://dmbus.cc/s----------.html?wd=@keyword",
-    "searchList": "//ul[@class*='v_list']/li",
-    "searchName": "//a[@class*='title']",
-    "searchResult": "//a[@class*='title']",
+    "searchMode": "api",
+    "searchApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://dmbus.cc/index.php/ajax/suggest",
+            "headers": {},
+            "query": {
+                "mid": "1",
+                "wd": "@keyword"
+            },
+            "bodyType": "none"
+        },
+        "listPath": "$.list[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.id",
+        "sourceTemplate": "https://dmbus.cc/v/@source.html"
+    },
     "chapterMode": "xpath",
     "chapterRoads": "//ul[@class*='play_list']",
     "chapterRoadName": "//ul[@class*='play_from']/li",
