@@ -3,7 +3,7 @@
     "type": "anime",
     "name": "Anime1",
     "author": "氦喵",
-    "version": "1.1",
+    "version": "1.2",
     "muliSources": false,
     "useWebview": false,
     "useNativePlayer": false,
@@ -12,6 +12,8 @@
     "adBlocker": true,
     "directConnection": false,
     "baseURL": "https://anime1.cc",
+    "userAgent": "",
+    "referer": "",
     "searchMode": "xpath",
     "searchURL": "https://anime1.cc/search?q=@keyword",
     "searchList": "//*[@class~='table-item']/a",
@@ -20,5 +22,5 @@
     "chapterMode": "xpath",
     "chapterRoads": "//main//ul",
     "chapterRoadName": "",
-    "chapterResult": "-/li/a[2]"
+    "chapterResult": "-//li/a[2]"
 }

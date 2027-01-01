@@ -122,7 +122,8 @@
   },
   "Anime1": {
     "site": "https://anime1.cc",
-    "mode": "XPath"
+    "mode": "XPath",
+    "lastVerified": "2027-01-01"
   },
   "Animoe": {
     "site": "https://animoe.org",
