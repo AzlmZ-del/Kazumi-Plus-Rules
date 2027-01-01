@@ -41,7 +41,8 @@
   },
   "大千视界": {
     "site": "https://www.sbdl.cc",
-    "mode": "API 搜索 + XPath 章节"
+    "mode": "API 搜索 + XPath 章节",
+    "lastVerified": "2027-01-01"
   },
   "动漫巴士": {
     "site": "https://dmbus.cc",

@@ -72,7 +72,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 次元城 | <https://www.cycani.org> | API | 2.8 | 2027-01-01 | 2027-01-01 |
 | 青空次元 | <https://www.sorani.net> | API | 1.4 | 2026-12-31 | 2027-01-01 |
 | 嘀哩嘀哩 | <https://dilidili.io> | XPath | 1.1 | 2026-12-21 | 2027-01-01 |
-| 大千视界 | <https://www.sbdl.cc> | API 搜索 + XPath 章节 | 1.5 | 2026-12-21 | 2026-12-21 |
+| 大千视界 | <https://www.sbdl.cc> | API 搜索 + XPath 章节 | 1.5 | 2026-12-21 | 2027-01-01 |
 | MX动漫 | <https://www.880nnn.com> | XPath | 2.7 | 2026-12-21 | 2026-12-21 |
 | 黑猫动漫 | <https://www.bmddm.com> | XPath | 1.3 | 2026-12-21 | 2026-12-21 |
 | MIKAN | <https://www.mgnacg.com> | API | 1.5 | 2026-12-21 | 2026-12-21 |
