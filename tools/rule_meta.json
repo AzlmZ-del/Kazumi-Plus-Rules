@@ -84,7 +84,8 @@
   },
   "Hanime1": {
     "site": "https://hanime1.me",
-    "mode": "XPath"
+    "mode": "XPath",
+    "lastVerified": "2027-01-01"
   },
   "天天动漫": {
     "site": "https://www.ttdm14.me",
