@@ -103,11 +103,11 @@
     "name": "Mifun-app",
     "author": "龙娘",
     "type": "API",
-    "version": "1.0",
+    "version": "1.1",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797712498000
+    "lastUpdate": 1798787002000
   },
   {
     "name": "MIKAN",
