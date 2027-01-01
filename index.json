@@ -53,11 +53,11 @@
     "name": "BILFUN",
     "author": "氦喵",
     "type": "XPath",
-    "version": "1.1",
+    "version": "1.2",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797707671000
+    "lastUpdate": 1798803498000
   },
   {
     "name": "giriGiriLove",

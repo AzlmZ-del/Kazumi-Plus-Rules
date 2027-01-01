@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 | 上次检查 |
 | --- | --- | --- | --- | --- | --- |
+| BILFUN | <https://bilfun.cc> | XPath | 1.2 | 2027-01-01 | 2027-01-01 |
 | MiFun | <https://ios.mifun.org> | API 搜索 + XPath 章节 | 1.2 | 2027-01-01 | 2027-01-01 |
 | KanAV | <https://kanav.ad> | API 搜索 + XPath 章节 | 1.2 | 2027-01-01 | 2027-01-01 |
 | Mifun-app | <http://cn.mymifun.com> | API | 1.1 | 2027-01-01 | 2027-01-01 |
@@ -87,7 +88,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 次元方舟 | <https://www.cyfz.org> | API | 1.4 | 2026-12-20 | 2027-01-01 |
 | Hanime1 | <https://hanime1.me> | XPath | 1.0 | 2026-12-20 | 2027-01-01 |
 | giriGiriLove | <https://m3u8.girigirilove.com> | API | 2.8 | 2026-12-20 | 2027-01-01 |
-| BILFUN | <https://bilfun.cc> | XPath | 1.1 | 2026-12-20 | 2026-12-20 |
 | AniWatch | <https://www.aniwatch.top> | API | 1.1 | 2026-12-20 | 2027-01-01 |
 | Animoe | <https://animoe.org> | API 搜索 + XPath 章节 | 1.1 | 2026-12-20 | 2026-12-20 |
 | Anime1 | <https://anime1.cc> | XPath | 1.1 | 2026-12-20 | 2026-12-20 |
