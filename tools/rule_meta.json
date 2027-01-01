@@ -65,7 +65,8 @@
   },
   "MIKAN": {
     "site": "https://www.mgnacg.com",
-    "mode": "API"
+    "mode": "API",
+    "lastVerified": "2027-01-01"
   },
   "MuteFun": {
     "site": "https://www.mutedm.com",
