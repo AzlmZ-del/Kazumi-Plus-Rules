@@ -72,7 +72,8 @@
   },
   "MX动漫": {
     "site": "https://www.880nnn.com",
-    "mode": "XPath"
+    "mode": "XPath",
+    "lastVerified": "2027-01-01"
   },
   "Hanime1": {
     "site": "https://hanime1.me",
