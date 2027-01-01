@@ -77,7 +77,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 嘀哩嘀哩 | <https://dilidili.io> | XPath | 1.1 | 2026-12-21 | 2027-01-01 |
 | 大千视界 | <https://www.sbdl.cc> | API 搜索 + XPath 章节 | 1.5 | 2026-12-21 | 2027-01-01 |
 | 七色番 | <https://www.7sefun.top> | API 搜索 + XPath 章节 | 1.9 | 2026-12-21 | 2027-01-01 |
-| 天天动漫 | <https://www.ttdm14.me> | API | 1.1 | 2026-12-20 | 2026-12-20 |
+| 天天动漫 | <https://www.ttdm14.me> | API | 1.1 | 2026-12-20 | 2027-01-01 |
 | 路漫漫 | <https://www.lmm21.com> | API 搜索 + XPath 章节 | 2.8 | 2026-12-20 | 2026-12-20 |
 | 月見乃依 | <https://bangumi.nl> | API | 1.1 | 2026-12-20 | 2027-01-01 |
 | 次元方舟 | <https://www.cyfz.org> | API | 1.4 | 2026-12-20 | 2026-12-20 |
