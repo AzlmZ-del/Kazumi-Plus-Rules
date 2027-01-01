@@ -53,6 +53,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 <!-- rules-table:start -->
 | 规则名 | 站点 | 模式 | 版本 | 最后更新 | 上次检查 |
 | --- | --- | --- | --- | --- | --- |
+| Anime1 | <https://anime1.cc> | XPath | 1.2 | 2027-01-01 | 2027-01-01 |
 | Animoe | <https://animoe.org> | API 搜索 + XPath 章节 | 1.2 | 2027-01-01 | 2027-01-01 |
 | BILFUN | <https://bilfun.cc> | XPath | 1.2 | 2027-01-01 | 2027-01-01 |
 | MiFun | <https://ios.mifun.org> | API 搜索 + XPath 章节 | 1.2 | 2027-01-01 | 2027-01-01 |
@@ -90,7 +91,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | Hanime1 | <https://hanime1.me> | XPath | 1.0 | 2026-12-20 | 2027-01-01 |
 | giriGiriLove | <https://m3u8.girigirilove.com> | API | 2.8 | 2026-12-20 | 2027-01-01 |
 | AniWatch | <https://www.aniwatch.top> | API | 1.1 | 2026-12-20 | 2027-01-01 |
-| Anime1 | <https://anime1.cc> | XPath | 1.1 | 2026-12-20 | 2026-12-20 |
 | Akianime | <https://www.akianime.cc> | XPath | 2.1 | 2026-12-20 | 2027-01-01 |
 | AGE | <https://www.agedm.io> | XPath | 2.4 | 2026-12-20 | 2027-01-01 |
 | 动漫MIKU | <https://www.dmmiku.com> | XPath | 1.0 | 2026-12-20 | 2026-12-20 |

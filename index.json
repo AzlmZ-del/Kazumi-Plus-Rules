@@ -23,11 +23,11 @@
     "name": "Anime1",
     "author": "氦喵",
     "type": "XPath",
-    "version": "1.1",
+    "version": "1.2",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797703863000
+    "lastUpdate": 1798804246000
   },
   {
     "name": "Animoe",
