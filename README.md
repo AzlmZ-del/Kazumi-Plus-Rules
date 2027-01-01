@@ -80,7 +80,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 七色番 | <https://www.7sefun.top> | API 搜索 + XPath 章节 | 1.9 | 2026-12-21 | 2027-01-01 |
 | 路漫漫 | <https://www.lmm21.com> | API 搜索 + XPath 章节 | 2.8 | 2026-12-20 | 2027-01-01 |
 | 月見乃依 | <https://bangumi.nl> | API | 1.1 | 2026-12-20 | 2027-01-01 |
-| 次元方舟 | <https://www.cyfz.org> | API | 1.4 | 2026-12-20 | 2026-12-20 |
+| 次元方舟 | <https://www.cyfz.org> | API | 1.4 | 2026-12-20 | 2027-01-01 |
 | MiliMili | <https://milimili.moe> | API | 1.1 | 2026-12-20 | 2026-12-20 |
 | Mifun-app | <http://cn.mymifun.com> | API | 1.0 | 2026-12-20 | 2026-12-20 |
 | MiFun | <https://ios.mifun.org> | API 搜索 + XPath 章节 | 1.1 | 2026-12-20 | 2026-12-20 |
