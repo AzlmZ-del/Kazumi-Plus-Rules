@@ -51,51 +51,51 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 站点与模式来自 `tools/rule_meta.json`），别手改。
 
 <!-- rules-table:start -->
-| 规则名 | 站点 | 模式 | 版本 | 最后更新 |
-| --- | --- | --- | --- | --- |
-| 喵次元 | <https://www.miaocy.cc> | XPath | 1.2 | 2027-01-01 |
-| 番茄动漫 | <https://www.fqdm.cc> | API 搜索 + XPath 章节 | 1.1 | 2027-01-01 |
-| 吥哩吥哩 | <https://www.blbl.tv> | XPath | 1.1 | 2027-01-01 |
-| 饭团动漫 | <https://acgfta.com> | XPath | 1.1 | 2027-01-01 |
-| 量子资源 | <https://lzizy.net> | API | 1.1 | 2027-01-01 |
-| 哔咪动漫 | <https://www.bimiacg14.net> | API 搜索 + XPath 章节 | 1.1 | 2027-01-01 |
-| NeoSekai | <https://neosek.ai> | API | 1.1 | 2027-01-01 |
-| omofuni | <https://omofun.in> | XPath | 1.5 | 2027-01-01 |
-| 海星动漫 | <https://www.haixingdmx.com> | XPath | 1.1 | 2027-01-01 |
-| 风车动漫 | <https://fcdm.org.cn> | API 搜索 + XPath 章节 | 1.2 | 2027-01-01 |
-| 樱花动漫 | <https://www.vdm5.com> | API 搜索 + XPath 章节 | 1.1 | 2027-01-01 |
-| 动漫共和国 | <https://www.dmghg1.com> | XPath | 1.1 | 2027-01-01 |
-| 囧次元 | <https://www.jcydm1.com> | API 搜索 + XPath 章节 | 1.1 | 2027-01-01 |
-| omofun-app | <https://omoo.app> | API | 1.2 | 2027-01-01 |
-| 稀饭动漫（新） | <https://next.xifanacg.com> | API | 1.8 | 2027-01-01 |
-| 次元城 | <https://www.cycani.org> | API | 2.8 | 2027-01-01 |
-| 青空次元 | <https://www.sorani.net> | API | 1.4 | 2027-01-01 |
-| 月見乃依 | <https://bangumi.nl> | API | 1.1 | 2027-01-01 |
-| 动漫巴士 | <https://dmbus.cc> | XPath | 1.8 | 2026-12-21 |
-| 嘀哩嘀哩 | <https://dilidili.io> | XPath | 1.1 | 2026-12-21 |
-| 大千视界 | <https://www.sbdl.cc> | API 搜索 + XPath 章节 | 1.5 | 2026-12-21 |
-| MX动漫 | <https://www.880nnn.com> | XPath | 2.7 | 2026-12-21 |
-| 黑猫动漫 | <https://www.bmddm.com> | XPath | 1.3 | 2026-12-21 |
-| MIKAN | <https://www.mgnacg.com> | API | 1.5 | 2026-12-21 |
-| 七色番 | <https://www.7sefun.top> | API 搜索 + XPath 章节 | 1.9 | 2026-12-21 |
-| 天天动漫 | <https://www.ttdm14.me> | API | 1.1 | 2026-12-20 |
-| 路漫漫 | <https://www.lmm21.com> | API 搜索 + XPath 章节 | 2.8 | 2026-12-20 |
-| 次元方舟 | <https://www.cyfz.org> | API | 1.4 | 2026-12-20 |
-| MiliMili | <https://milimili.moe> | API | 1.1 | 2026-12-20 |
-| Mifun-app | <http://cn.mymifun.com> | API | 1.0 | 2026-12-20 |
-| MiFun | <https://ios.mifun.org> | API 搜索 + XPath 章节 | 1.1 | 2026-12-20 |
-| KanAV | <https://kanav.ad> | API 搜索 + XPath 章节 | 1.1 | 2026-12-20 |
-| Hanime1 | <https://hanime1.me> | XPath | 1.0 | 2026-12-20 |
-| giriGiriLove | <https://m3u8.girigirilove.com> | API | 2.8 | 2026-12-20 |
-| BILFUN | <https://bilfun.cc> | XPath | 1.1 | 2026-12-20 |
-| AniWatch | <https://www.aniwatch.top> | API | 1.1 | 2026-12-20 |
-| Animoe | <https://animoe.org> | API 搜索 + XPath 章节 | 1.1 | 2026-12-20 |
-| Anime1 | <https://anime1.cc> | XPath | 1.1 | 2026-12-20 |
-| Akianime | <https://www.akianime.cc> | XPath | 2.1 | 2026-12-20 |
-| AGE | <https://www.agedm.io> | XPath | 2.4 | 2026-12-20 |
-| 动漫MIKU | <https://www.dmmiku.com> | XPath | 1.0 | 2026-12-20 |
-| 影视森林 | <https://www.hc34567.com> | API 搜索 + XPath 章节 | 1.0 | 2026-12-20 |
-| 樱花动漫-xyz | <https://www.yinhuadm.xyz> | API 搜索 + XPath 章节 | 1.0 | 2026-12-19 |
+| 规则名 | 站点 | 模式 | 版本 | 最后更新 | 上次检查 |
+| --- | --- | --- | --- | --- | --- |
+| 喵次元 | <https://www.miaocy.cc> | XPath | 1.2 | 2027-01-01 | 2027-01-01 |
+| 番茄动漫 | <https://www.fqdm.cc> | API 搜索 + XPath 章节 | 1.1 | 2027-01-01 | 2027-01-01 |
+| 吥哩吥哩 | <https://www.blbl.tv> | XPath | 1.1 | 2027-01-01 | 2027-01-01 |
+| 饭团动漫 | <https://acgfta.com> | XPath | 1.1 | 2027-01-01 | 2027-01-01 |
+| 量子资源 | <https://lzizy.net> | API | 1.1 | 2027-01-01 | 2027-01-01 |
+| 哔咪动漫 | <https://www.bimiacg14.net> | API 搜索 + XPath 章节 | 1.1 | 2027-01-01 | 2027-01-01 |
+| NeoSekai | <https://neosek.ai> | API | 1.1 | 2027-01-01 | 2027-01-01 |
+| omofuni | <https://omofun.in> | XPath | 1.5 | 2027-01-01 | 2027-01-01 |
+| 海星动漫 | <https://www.haixingdmx.com> | XPath | 1.1 | 2027-01-01 | 2027-01-01 |
+| 风车动漫 | <https://fcdm.org.cn> | API 搜索 + XPath 章节 | 1.2 | 2027-01-01 | 2027-01-01 |
+| 樱花动漫 | <https://www.vdm5.com> | API 搜索 + XPath 章节 | 1.1 | 2027-01-01 | 2027-01-01 |
+| 动漫共和国 | <https://www.dmghg1.com> | XPath | 1.1 | 2027-01-01 | 2027-01-01 |
+| 囧次元 | <https://www.jcydm1.com> | API 搜索 + XPath 章节 | 1.1 | 2027-01-01 | 2027-01-01 |
+| omofun-app | <https://omoo.app> | API | 1.2 | 2027-01-01 | 2027-01-01 |
+| 稀饭动漫（新） | <https://next.xifanacg.com> | API | 1.8 | 2027-01-01 | 2027-01-01 |
+| 次元城 | <https://www.cycani.org> | API | 2.8 | 2027-01-01 | 2027-01-01 |
+| 青空次元 | <https://www.sorani.net> | API | 1.4 | 2026-12-31 | 2027-01-01 |
+| 动漫巴士 | <https://dmbus.cc> | XPath | 1.8 | 2026-12-21 | 2026-12-21 |
+| 嘀哩嘀哩 | <https://dilidili.io> | XPath | 1.1 | 2026-12-21 | 2026-12-21 |
+| 大千视界 | <https://www.sbdl.cc> | API 搜索 + XPath 章节 | 1.5 | 2026-12-21 | 2026-12-21 |
+| MX动漫 | <https://www.880nnn.com> | XPath | 2.7 | 2026-12-21 | 2026-12-21 |
+| 黑猫动漫 | <https://www.bmddm.com> | XPath | 1.3 | 2026-12-21 | 2026-12-21 |
+| MIKAN | <https://www.mgnacg.com> | API | 1.5 | 2026-12-21 | 2026-12-21 |
+| 七色番 | <https://www.7sefun.top> | API 搜索 + XPath 章节 | 1.9 | 2026-12-21 | 2026-12-21 |
+| 天天动漫 | <https://www.ttdm14.me> | API | 1.1 | 2026-12-20 | 2026-12-20 |
+| 路漫漫 | <https://www.lmm21.com> | API 搜索 + XPath 章节 | 2.8 | 2026-12-20 | 2026-12-20 |
+| 月見乃依 | <https://bangumi.nl> | API | 1.1 | 2026-12-20 | 2027-01-01 |
+| 次元方舟 | <https://www.cyfz.org> | API | 1.4 | 2026-12-20 | 2026-12-20 |
+| MiliMili | <https://milimili.moe> | API | 1.1 | 2026-12-20 | 2026-12-20 |
+| Mifun-app | <http://cn.mymifun.com> | API | 1.0 | 2026-12-20 | 2026-12-20 |
+| MiFun | <https://ios.mifun.org> | API 搜索 + XPath 章节 | 1.1 | 2026-12-20 | 2026-12-20 |
+| KanAV | <https://kanav.ad> | API 搜索 + XPath 章节 | 1.1 | 2026-12-20 | 2026-12-20 |
+| Hanime1 | <https://hanime1.me> | XPath | 1.0 | 2026-12-20 | 2026-12-20 |
+| giriGiriLove | <https://m3u8.girigirilove.com> | API | 2.8 | 2026-12-20 | 2026-12-20 |
+| BILFUN | <https://bilfun.cc> | XPath | 1.1 | 2026-12-20 | 2026-12-20 |
+| AniWatch | <https://www.aniwatch.top> | API | 1.1 | 2026-12-20 | 2026-12-20 |
+| Animoe | <https://animoe.org> | API 搜索 + XPath 章节 | 1.1 | 2026-12-20 | 2026-12-20 |
+| Anime1 | <https://anime1.cc> | XPath | 1.1 | 2026-12-20 | 2026-12-20 |
+| Akianime | <https://www.akianime.cc> | XPath | 2.1 | 2026-12-20 | 2026-12-20 |
+| AGE | <https://www.agedm.io> | XPath | 2.4 | 2026-12-20 | 2026-12-20 |
+| 动漫MIKU | <https://www.dmmiku.com> | XPath | 1.0 | 2026-12-20 | 2026-12-20 |
+| 影视森林 | <https://www.hc34567.com> | API 搜索 + XPath 章节 | 1.0 | 2026-12-20 | 2026-12-20 |
+| 樱花动漫-xyz | <https://www.yinhuadm.xyz> | API 搜索 + XPath 章节 | 1.0 | 2026-12-19 | 2026-12-19 |
 <!-- rules-table:end -->
 
 ## 与官方版的兼容性
