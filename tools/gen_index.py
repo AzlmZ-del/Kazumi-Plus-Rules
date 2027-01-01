@@ -178,26 +178,29 @@ def rule_base_url(name: str) -> str:
 def render_table(entries: list[dict]) -> str:
     """README 里「收录的源」那张表，版本与日期来自 index.json。
 
-    行序按 lastUpdate 降序（最近更新的排最上）；index.json 本身保持 name 序，
+    行序按显示日期降序（最近更新/校验的排最上）；index.json 本身保持 name 序，
     客户端按 name 索引不依赖顺序，只有这张人看的表格才按时间排。
+    若 tools/rule_meta.json 中登记了 lastVerified（YYYY-MM-DD），优先用于「最后更新」列。
     """
     meta = load_rule_meta()
-    by_update = sorted(entries, key=lambda item: item["lastUpdate"], reverse=True)
-    lines = [
-        "| 规则名 | 站点 | 模式 | 版本 | 最后更新 |",
-        "| --- | --- | --- | --- | --- |",
-    ]
-    for entry in by_update:
+    rows: list[tuple[str, int, str]] = []
+    for entry in entries:
         name = entry["name"]
         info = meta.get(name, {})
         site = str(info.get("site") or rule_base_url(name))
         site_cell = f"<{site}>" if site else ""
         mode = str(info.get("mode", ""))
         stamp = entry["lastUpdate"] / 1000 + TABLE_UTC_OFFSET
-        day = time.strftime("%Y-%m-%d", time.gmtime(stamp))
-        lines.append(
-            f"| {name} | {site_cell} | {mode} | {entry['version']} | {day} |"
-        )
+        git_day = time.strftime("%Y-%m-%d", time.gmtime(stamp))
+        verified = str(info.get("lastVerified") or "").strip()
+        day = verified if verified else git_day
+        rows.append((day, int(entry["lastUpdate"]), f"| {name} | {site_cell} | {mode} | {entry['version']} | {day} |"))
+    rows.sort(key=lambda item: (item[0], item[1]), reverse=True)
+    lines = [
+        "| 规则名 | 站点 | 模式 | 版本 | 最后更新 |",
+        "| --- | --- | --- | --- | --- |",
+    ]
+    lines.extend(item[2] for item in rows)
     return "\n".join(lines)
 
 

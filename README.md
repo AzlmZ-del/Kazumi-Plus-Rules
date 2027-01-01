@@ -69,6 +69,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | omofun-app | <https://omoo.app> | API | 1.2 | 2027-01-01 |
 | 稀饭动漫（新） | <https://next.xifanacg.com> | API | 1.8 | 2027-01-01 |
 | 次元城 | <https://www.cycani.org> | API | 2.8 | 2027-01-01 |
+| 月見乃依 | <https://bangumi.nl> | API | 1.1 | 2027-01-01 |
 | 青空次元 | <https://www.sorani.net> | API | 1.4 | 2026-12-31 |
 | 动漫巴士 | <https://dmbus.cc> | XPath | 1.8 | 2026-12-21 |
 | 嘀哩嘀哩 | <https://dilidili.io> | XPath | 1.1 | 2026-12-21 |
@@ -79,7 +80,6 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | 七色番 | <https://www.7sefun.top> | API 搜索 + XPath 章节 | 1.9 | 2026-12-21 |
 | 天天动漫 | <https://www.ttdm14.me> | API | 1.1 | 2026-12-20 |
 | 路漫漫 | <https://www.lmm21.com> | API 搜索 + XPath 章节 | 2.8 | 2026-12-20 |
-| 月見乃依 | <https://bangumi.nl> | API | 1.1 | 2026-12-20 |
 | 次元方舟 | <https://www.cyfz.org> | API | 1.4 | 2026-12-20 |
 | MiliMili | <https://milimili.moe> | API | 1.1 | 2026-12-20 |
 | Mifun-app | <http://cn.mymifun.com> | API | 1.0 | 2026-12-20 |

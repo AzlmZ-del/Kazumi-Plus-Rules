@@ -81,7 +81,8 @@
   },
   "月見乃依": {
     "site": "https://bangumi.nl",
-    "mode": "API"
+    "mode": "API",
+    "lastVerified": "2027-01-01"
   },
   "AniWatch": {
     "site": "https://www.aniwatch.top",
