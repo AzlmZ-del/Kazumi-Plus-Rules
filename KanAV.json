@@ -3,7 +3,7 @@
     "type": "anime",
     "name": "KanAV",
     "author": "氦喵",
-    "version": "1.1",
+    "version": "1.2",
     "muliSources": false,
     "useWebview": false,
     "useNativePlayer": false,
@@ -13,6 +13,7 @@
     "directConnection": false,
     "baseURL": "https://kanav.ad",
     "userAgent": "",
+    "referer": "",
     "searchMode": "api",
     "searchApiConfig": {
         "request": {
