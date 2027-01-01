@@ -60,7 +60,8 @@
   },
   "giriGiriLove": {
     "site": "https://m3u8.girigirilove.com",
-    "mode": "API"
+    "mode": "API",
+    "lastVerified": "2027-01-01"
   },
   "路漫漫": {
     "site": "https://www.lmm21.com",

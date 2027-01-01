@@ -86,7 +86,7 @@ https://raw.githubusercontent.com/AzlmZ-del/Kazumi-Plus-Rules/main/
 | MiFun | <https://ios.mifun.org> | API 搜索 + XPath 章节 | 1.1 | 2026-12-20 | 2026-12-20 |
 | KanAV | <https://kanav.ad> | API 搜索 + XPath 章节 | 1.1 | 2026-12-20 | 2026-12-20 |
 | Hanime1 | <https://hanime1.me> | XPath | 1.0 | 2026-12-20 | 2026-12-20 |
-| giriGiriLove | <https://m3u8.girigirilove.com> | API | 2.8 | 2026-12-20 | 2026-12-20 |
+| giriGiriLove | <https://m3u8.girigirilove.com> | API | 2.8 | 2026-12-20 | 2027-01-01 |
 | BILFUN | <https://bilfun.cc> | XPath | 1.1 | 2026-12-20 | 2026-12-20 |
 | AniWatch | <https://www.aniwatch.top> | API | 1.1 | 2026-12-20 | 2027-01-01 |
 | Animoe | <https://animoe.org> | API 搜索 + XPath 章节 | 1.1 | 2026-12-20 | 2026-12-20 |
