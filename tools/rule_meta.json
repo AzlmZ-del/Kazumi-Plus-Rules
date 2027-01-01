@@ -147,7 +147,8 @@
   },
   "MiFun": {
     "site": "https://ios.mifun.org",
-    "mode": "API 搜索 + XPath 章节"
+    "mode": "API 搜索 + XPath 章节",
+    "lastVerified": "2027-01-01"
   },
   "omofun-app": {
     "site": "https://omoo.app",
