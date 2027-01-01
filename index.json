@@ -273,11 +273,11 @@
     "name": "天天动漫",
     "author": "氦喵",
     "type": "API",
-    "version": "1.1",
+    "version": "1.2",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797757070000
+    "lastUpdate": 1798785759000
   },
   {
     "name": "影视森林",
