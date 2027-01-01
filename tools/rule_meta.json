@@ -149,7 +149,8 @@
   },
   "Mifun-app": {
     "site": "http://cn.mymifun.com",
-    "mode": "API"
+    "mode": "API",
+    "lastVerified": "2027-01-01"
   },
   "吥哩吥哩": {
     "site": "https://www.blbl.tv",

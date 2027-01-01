@@ -3,8 +3,8 @@
   "type": "anime",
   "name": "Mifun-app",
   "author": "龙娘",
-  "version": "1.0",
-  "muliSources": true,
+  "version": "1.1",
+  "muliSources": false,
   "useWebview": false,
   "useNativePlayer": false,
   "usePost": false,
@@ -24,6 +24,8 @@
     "requestContext": "v3-request",
     "responseContext": "v3-response"
   },
+  "userAgent": "",
+  "referer": "",
   "searchMode": "api",
   "searchApiConfig": {
     "request": {
