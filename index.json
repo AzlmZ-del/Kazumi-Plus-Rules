@@ -202,12 +202,12 @@
   {
     "name": "动漫巴士",
     "author": "氦喵",
-    "type": "XPath",
-    "version": "1.8",
+    "type": "混合",
+    "version": "1.9",
     "directConnection": false,
     "useNativePlayer": false,
     "antiCrawlerEnabled": false,
-    "lastUpdate": 1797836501000
+    "lastUpdate": 1798780831000
   },
   {
     "name": "吥哩吥哩",
